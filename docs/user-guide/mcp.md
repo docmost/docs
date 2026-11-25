@@ -204,6 +204,24 @@ The MCP server exposes the following tools:
 | **list_templates** | List the templates you can use |
 | **get_template** | Get the content of a template |
 
+### Bases
+
+| Tool | Description |
+|------|-------------|
+| **list_bases** | Find bases by name across your spaces or in one space |
+| **get_base** | Get a base's properties and views |
+| **list_base_rows** | List a base's rows, with filters and sorting |
+| **get_base_row** | Get one row of a base |
+| **create_base** | Create a base in a space or under a page |
+| **create_base_property** | Add a property to a base |
+| **update_base_property** | Rename a property or change its choices and options |
+| **create_base_rows** | Add rows to a base |
+| **update_base_rows** | Change cells in a base's rows |
+| **create_base_view** | Add a table, kanban or calendar view |
+| **update_base_view** | Change a view's filter, sorting or layout |
+
+The base tools work with [Bases](/user-guide/bases). Tools can't delete bases, properties, rows or views. A property's type can only change while no row has a value in it. Page tools don't change a base's rows, and bases can't be duplicated or copied to another space through MCP yet.
+
 ### Other
 
 | Tool | Description |

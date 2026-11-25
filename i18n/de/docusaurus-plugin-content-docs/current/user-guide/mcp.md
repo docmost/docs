@@ -204,6 +204,24 @@ Der MCP-Server stellt die folgenden Tools bereit:
 | **list_templates** | Die Vorlagen auflisten, die Sie verwenden können |
 | **get_template** | Den Inhalt einer Vorlage abrufen |
 
+### Bases
+
+| Tool | Beschreibung |
+|------|-------------|
+| **list_bases** | Bases nach Namen in allen Bereichen oder in einem Bereich finden |
+| **get_base** | Die Eigenschaften und Ansichten einer Base abrufen |
+| **list_base_rows** | Die Zeilen einer Base mit Filtern und Sortierung auflisten |
+| **get_base_row** | Eine Zeile einer Base abrufen |
+| **create_base** | Eine Base in einem Bereich oder unter einer Seite erstellen |
+| **create_base_property** | Eine Eigenschaft zu einer Base hinzufügen |
+| **update_base_property** | Eine Eigenschaft umbenennen oder ihre Auswahlmöglichkeiten und Optionen ändern |
+| **create_base_rows** | Zeilen zu einer Base hinzufügen |
+| **update_base_rows** | Zellen in den Zeilen einer Base ändern |
+| **create_base_view** | Eine Tabellen-, Kanban- oder Kalenderansicht hinzufügen |
+| **update_base_view** | Filter, Sortierung oder Layout einer Ansicht ändern |
+
+Die Base-Tools arbeiten mit [Bases](/user-guide/bases). Tools können keine Bases, Eigenschaften, Zeilen oder Ansichten löschen. Der Typ einer Eigenschaft lässt sich nur ändern, solange keine Zeile einen Wert darin hat. Seiten-Tools ändern keine Zeilen einer Base, und Bases lassen sich über MCP noch nicht duplizieren oder in einen anderen Bereich kopieren.
+
 ### Sonstiges
 
 | Tool | Beschreibung |
