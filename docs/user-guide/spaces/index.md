@@ -134,6 +134,6 @@ Only workspace owners can delete a space permanently. Click **Permanently delete
 
 > ⚠️ Permanently deleting a space removes all its pages, comments and attachments. This can't be undone.
 
-Spaces left in the trash are deleted permanently after the workspace's trash retention period, which is 30 days by default. In paid editions, you can change the period under **Settings > Security**.
+Spaces left in the trash are deleted permanently after the workspace's trash retention period, which is 30 days by default. In the Enterprise edition, you can change the period under **Settings > Security**.
 
 A trashed space keeps its URL slug until it's permanently deleted, so you can't use that slug for a new space in the meantime. While your personal space is in the trash, you can't create a new personal space.
