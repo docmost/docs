@@ -122,18 +122,16 @@ To delete a space:
 1. Open the space's **Settings**.
 2. Switch to the **Settings** tab.
 3. Click the **Delete** button.
-4. In the confirmation dialog:
-   - Type the space name to confirm.
-   - Click **Confirm**.
+4. In the **Move this space to trash?** dialog, click **Move to trash**.
 
-Workspace admins and owners find trashed spaces in **Settings > Spaces**. Choose **Trash** in the filter next to the search box.
+Workspace admins and owners find trashed spaces in **Settings** > **Spaces**. Choose **Trash** in the filter next to the search box.
 
-To restore a space, click **Restore** next to it in the trash. The space comes back exactly as it was, with its members, permissions, share links, published state and settings.
+To restore a space, open the actions menu on its row in the trash and click **Restore**. The space comes back exactly as it was, with its members, permissions, share links, published state and settings.
 
-Only workspace owners can delete a space permanently. Click **Permanently delete** next to the space in the trash and type the space name to confirm.
+Only workspace owners can delete a space permanently. Open the actions menu on the space's row in the trash, click **Permanently delete** and type the space name to confirm.
 
 > ⚠️ Permanently deleting a space removes all its pages, comments and attachments. This can't be undone.
 
-Spaces left in the trash are deleted permanently after the workspace's trash retention period, which is 30 days by default. In the Enterprise edition, you can change the period under **Settings > Security**.
+Spaces left in the trash are deleted permanently after the workspace's trash retention period, which is 30 days by default. In the Enterprise edition, you can change the period under **Settings** > [**Security & SSO**](/user-guide/security#trash-retention).
 
 A trashed space keeps its URL slug until it's permanently deleted, so you can't use that slug for a new space in the meantime. While your personal space is in the trash, you can't create a new personal space.

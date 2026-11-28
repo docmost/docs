@@ -122,18 +122,16 @@ So löschen Sie einen Bereich:
 1. Öffnen Sie die **Einstellungen** des Bereichs.
 2. Wechseln Sie zum Tab **Einstellungen**.
 3. Klicken Sie auf die Schaltfläche **Löschen**.
-4. Im Bestätigungsdialog:
-   - Geben Sie zur Bestätigung den Bereichsnamen ein.
-   - Klicken Sie auf **Bestätigen**.
+4. Klicken Sie im Bestätigungsdialog auf **In den Papierkorb verschieben**.
 
-Workspace-Admins und -Eigentümer finden gelöschte Bereiche unter **Einstellungen > Bereiche**. Wählen Sie im Filter neben dem Suchfeld **Papierkorb**.
+Eigentümer und Administratoren des Arbeitsbereichs finden gelöschte Bereiche unter **Einstellungen** > **Bereiche**. Wählen Sie im Filter neben dem Suchfeld **Papierkorb**.
 
-Um einen Bereich wiederherzustellen, klicken Sie im Papierkorb neben dem Bereich auf **Wiederherstellen**. Der Bereich kommt genau so zurück, wie er war, mit seinen Mitgliedern, Berechtigungen, Freigabelinks, seinem Veröffentlichungsstatus und seinen Einstellungen.
+Um einen Bereich wiederherzustellen, öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs und klicken Sie auf **Wiederherstellen**. Der Bereich kommt genau so zurück, wie er war, mit seinen Mitgliedern, Berechtigungen, Freigabelinks, seinem Veröffentlichungsstatus und seinen Einstellungen.
 
-Nur Workspace-Eigentümer können einen Bereich dauerhaft löschen. Klicken Sie im Papierkorb neben dem Bereich auf **Endgültig löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
+Nur Eigentümer des Arbeitsbereichs können einen Bereich dauerhaft löschen. Öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs, klicken Sie auf **Endgültig löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
 
 > ⚠️ Beim dauerhaften Löschen eines Bereichs werden alle seine Seiten, Kommentare und Anhänge entfernt. Das lässt sich nicht rückgängig machen.
 
-Bereiche, die im Papierkorb bleiben, werden nach der Aufbewahrungsfrist des Workspace für den Papierkorb dauerhaft gelöscht. Standardmäßig sind das 30 Tage. In der Enterprise-Edition können Sie die Frist unter **Einstellungen > Sicherheit** ändern.
+Bereiche, die im Papierkorb bleiben, werden nach der **Aufbewahrungsdauer des Papierkorbs** des Arbeitsbereichs dauerhaft gelöscht. Standardmäßig sind das 30 Tage. In der Enterprise-Edition können Sie die Frist unter **Einstellungen** > [**Security & SSO**](/user-guide/security#trash-retention) ändern.
 
 Ein Bereich im Papierkorb behält seinen URL-Slug, bis er dauerhaft gelöscht wird. Sie können diesen Slug in der Zwischenzeit nicht für einen neuen Bereich verwenden. Solange Ihr persönlicher Bereich im Papierkorb liegt, können Sie keinen neuen persönlichen Bereich erstellen.
