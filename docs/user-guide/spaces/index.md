@@ -115,13 +115,25 @@ Personal spaces can't be archived.
 
 ### Deleting a Space
 
-To permanently delete a space:
+Deleting a space moves it to the trash. Its members lose access right away.
 
-1. Open the space’s **Settings**.
+To delete a space:
+
+1. Open the space's **Settings**.
 2. Switch to the **Settings** tab.
 3. Click the **Delete** button.
 4. In the confirmation dialog:
    - Type the space name to confirm.
    - Click **Confirm**.
 
-> ⚠️ This action is irreversible. The space and all its content will be permanently deleted.
+Workspace admins and owners find trashed spaces in **Settings > Spaces**. Choose **Trash** in the filter next to the search box.
+
+To restore a space, click **Restore** next to it in the trash. The space comes back exactly as it was, with its members, permissions, share links, published state and settings.
+
+Only workspace owners can delete a space permanently. Click **Permanently delete** next to the space in the trash and type the space name to confirm.
+
+> ⚠️ Permanently deleting a space removes all its pages, comments and attachments. This can't be undone.
+
+Spaces left in the trash are deleted permanently after the workspace's trash retention period, which is 30 days by default. In paid editions, you can change the period under **Settings > Security**.
+
+A trashed space keeps its URL slug until it's permanently deleted, so you can't use that slug for a new space in the meantime. While your personal space is in the trash, you can't create a new personal space.

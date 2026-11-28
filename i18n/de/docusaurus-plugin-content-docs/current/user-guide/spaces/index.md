@@ -115,7 +115,9 @@ Persönliche Bereiche können nicht archiviert werden.
 
 ### Einen Bereich löschen
 
-So löschen Sie einen Bereich dauerhaft:
+Wenn Sie einen Bereich löschen, wird er in den Papierkorb verschoben. Seine Mitglieder verlieren sofort den Zugriff.
+
+So löschen Sie einen Bereich:
 
 1. Öffnen Sie die **Einstellungen** des Bereichs.
 2. Wechseln Sie zum Tab **Einstellungen**.
@@ -124,4 +126,14 @@ So löschen Sie einen Bereich dauerhaft:
    - Geben Sie zur Bestätigung den Bereichsnamen ein.
    - Klicken Sie auf **Bestätigen**.
 
-> ⚠️ Diese Aktion ist unwiderruflich. Der Bereich und sein gesamter Inhalt werden dauerhaft gelöscht.
+Workspace-Admins und -Eigentümer finden gelöschte Bereiche unter **Einstellungen > Bereiche**. Wählen Sie im Filter neben dem Suchfeld **Papierkorb**.
+
+Um einen Bereich wiederherzustellen, klicken Sie im Papierkorb neben dem Bereich auf **Wiederherstellen**. Der Bereich kommt genau so zurück, wie er war, mit seinen Mitgliedern, Berechtigungen, Freigabelinks, seinem Veröffentlichungsstatus und seinen Einstellungen.
+
+Nur Workspace-Eigentümer können einen Bereich dauerhaft löschen. Klicken Sie im Papierkorb neben dem Bereich auf **Dauerhaft löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
+
+> ⚠️ Beim dauerhaften Löschen eines Bereichs werden alle seine Seiten, Kommentare und Anhänge entfernt. Das lässt sich nicht rückgängig machen.
+
+Bereiche, die im Papierkorb bleiben, werden nach der Aufbewahrungsfrist des Workspace für den Papierkorb dauerhaft gelöscht. Standardmäßig sind das 30 Tage. In den kostenpflichtigen Editionen können Sie die Frist unter **Einstellungen > Sicherheit** ändern.
+
+Ein Bereich im Papierkorb behält seinen URL-Slug, bis er dauerhaft gelöscht wird. Sie können diesen Slug in der Zwischenzeit nicht für einen neuen Bereich verwenden. Solange Ihr persönlicher Bereich im Papierkorb liegt, können Sie keinen neuen persönlichen Bereich erstellen.
