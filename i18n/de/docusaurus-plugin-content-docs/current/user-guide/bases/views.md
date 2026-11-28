@@ -8,7 +8,7 @@ tags:
 
 Eine Ansicht ist eine gespeicherte Art, die Zeilen in einer Base zu betrachten. Jede Ansicht merkt sich ihre eigenen Filter, Sortierungen, sichtbaren Eigenschaften, das Spaltenlayout und die Gruppierung, sodass Sie eine Tabelle zum Bearbeiten und ein Board zum Verfolgen derselben Datensätze behalten können. Ansichten erscheinen als Registerkarten über der Base. Klicken Sie auf eine Registerkarte, um zu ihr zu wechseln.
 
-Eine Base unterstützt drei Ansichtstypen: **Tabelle**, **Kanban** und **Kalender**.
+Eine Base unterstützt vier Ansichtstypen: **Tabelle**, **Kanban**, **Kalender** und **Zeitleiste**.
 
 ## Tabellenansicht
 
@@ -57,12 +57,35 @@ Ziehen funktioniert nur mit einer Eigenschaft vom Typ **Datum**, da **Erstellt a
 
 Sie können einen Kalender wie jede andere Ansicht filtern. Zeilen sind nach Datum sortiert. Uhrzeiten erscheinen in Ihrer eigenen Zeitzone, und Daten ohne Uhrzeit stehen für alle am selben Tag.
 
+## Zeitleistenansicht {#timeline-view}
+
+Die Zeitleistenansicht ordnet Zeilen entlang der Zeit an. Jede Zeile hat eine eigene Linie, und ein Balken zeigt, wann sie beginnt und endet. So planen Sie Projekte, Starts und Zeitpläne. Die Zeitleistenansicht ist in der Enterprise Edition verfügbar.
+
+Wählen Sie in den Zeitleisteneinstellungen (Zahnradsymbol) unter **Zeitleiste nach** die Eigenschaft aus. Das kann eine Eigenschaft vom Typ **Datum**, **Erstellt am** oder **Zuletzt bearbeitet am** sein. Ein Datum mit Enddatum bestimmt die Länge des Balkens. Um Beginn und Ende in zwei Eigenschaften zu führen, schalten Sie **Separates Enddatum** ein und wählen die Eigenschaft unter **Enddatum**. Hat die Base keine Datumseigenschaft, klicken Sie auf **Datumseigenschaft erstellen**.
+
+- Wählen Sie im Menü neben **Heute** einen Zoom: **Stunden**, **Tag**, **Woche**, **2 Wochen**, **Monat**, **Quartal**, **Jahr** oder **5 Jahre**. Mit **Heute** und den Pfeilen bewegen Sie sich durch die Zeit, oder Sie scrollen seitwärts.
+- Die Tabelle links listet alle Zeilen auf, auch Zeilen ohne Datum. Blenden Sie sie mit den Pfeilen oben ein oder aus, ziehen Sie ihren Rand, um die Breite zu ändern, und wählen Sie ihre Spalten unter **Tabelleneigenschaften**. Auf kleinen Bildschirmen ist die Tabelle zunächst ausgeblendet.
+- Jeder Balken zeigt den Titel der Zeile. Weitere Eigenschaften für die Balken wählen Sie unter **Balkeneigenschaften**.
+- Liegt ein Balken außerhalb der sichtbaren Daten, erscheint am Rand seiner Linie ein Pfeil. Klicken Sie darauf, um zum Balken zu springen.
+- Fahren Sie mit der Maus über einen Balken, um Beginn und Ende über der Zeitleiste zu sehen.
+
+Wenn Sie die Base bearbeiten können:
+
+- Ziehen Sie einen Balken, um ihn zu verschieben. Ziehen Sie seinen linken oder rechten Rand, um Beginn oder Ende zu ändern.
+- Klicken Sie auf die Linie einer Zeile ohne Datum, um ihr ein Datum zu geben, oder ziehen Sie für einen Zeitraum.
+- Klicken Sie unten auf **Neu**, um eine Zeile hinzuzufügen. Klicken oder ziehen Sie auf dieser Linie, um eine Zeile mit Datum hinzuzufügen.
+- Änderungen am Zoom, an **Zeitleiste nach**, an der Tabelle und an den **Balkeneigenschaften** werden für alle gespeichert.
+
+Ziehen funktioniert nur mit Eigenschaften vom Typ **Datum**, weil **Erstellt am** und **Zuletzt bearbeitet am** automatisch ausgefüllt werden. Klicken Sie auf einen Balken, um seine Zeile zu öffnen.
+
+Sie können eine Zeitleiste wie eine Tabelle sortieren und filtern. Uhrzeiten erscheinen in Ihrer eigenen Zeitzone, und Daten ohne Uhrzeit stehen für alle am selben Tag.
+
 ## Ansichten erstellen und verwalten
 
 1. Klicken Sie auf **+** neben den Ansichts-Registerkarten.
-2. Wählen Sie **Tabelle**, **Kanban** oder **Kalender**.
+2. Wählen Sie **Tabelle**, **Kanban**, **Kalender** oder **Zeitleiste**.
 3. Wählen Sie für eine Kanban-Ansicht die Auswahl- oder Status-Eigenschaft, nach der gruppiert werden soll. Wenn die Base genau eine solche Eigenschaft hat, wird sie automatisch verwendet.
-4. Wählen Sie für eine Kalenderansicht die Datumseigenschaft. Wenn die Base genau eine Eigenschaft vom Typ **Datum** hat, wird sie automatisch verwendet.
+4. Wählen Sie für eine Kalender- oder Zeitleistenansicht die Datumseigenschaft. Wenn die Base genau eine Eigenschaft vom Typ **Datum** hat, wird sie automatisch verwendet.
 
 Um eine Ansicht umzubenennen, neu anzuordnen oder zu löschen, verwenden Sie ihre Registerkarte.
 
