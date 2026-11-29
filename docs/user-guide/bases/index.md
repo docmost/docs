@@ -58,7 +58,7 @@ Every base supports four view types:
 - **Table**: a spreadsheet-style grid of rows and columns. Best for editing and scanning data.
 - **Kanban**: a board grouped by a Select or Status property, with one column per option. Best for moving records through stages.
 - **Calendar**: a monthly or weekly calendar with rows placed by a date property. Best for schedules and deadlines.
-- **Timeline**: one line per row with a bar from its start to its end, next to a table. Best for project plans and roadmaps. Available in the Enterprise edition.
+- **Timeline**: one line per row with a bar from its start to its end, next to a table. Best for project plans and roadmaps.
 
 See [Views](./views.md) for how to create and configure them.
 
@@ -76,7 +76,7 @@ The Calendar view places each row on the day of its date property. Drag a row to
 
 ### Timeline
 
-The Timeline view gives each row its own line and draws a bar from its start date to its end date. Drag a bar to reschedule it, or drag its edges to change the dates. It's best for project plans and roadmaps, and it is available in the Enterprise edition. See [Timeline View](./views.md#timeline-view).
+The Timeline view gives each row its own line and draws a bar from its start date to its end date. Drag a bar to reschedule it, or drag its edges to change the dates. It's best for project plans and roadmaps. See [Timeline View](./views.md#timeline-view).
 
 ## Permissions & Access
 

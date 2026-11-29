@@ -57,7 +57,7 @@ Jede Base unterstützt vier Ansichtstypen:
 - **Tabelle**: ein tabellenkalkulationsähnliches Raster aus Zeilen und Spalten. Am besten geeignet zum Bearbeiten und Durchsehen von Daten.
 - **Kanban**: ein Board, das nach einer Auswahl- oder Status-Eigenschaft gruppiert ist, mit einer Spalte pro Option. Am besten geeignet, um Datensätze durch Phasen zu bewegen.
 - **Kalender**: ein Monats- oder Wochenkalender, in dem Zeilen nach einer Datumseigenschaft angeordnet sind. Am besten geeignet für Zeitpläne und Fristen.
-- **Zeitleiste**: eine Linie pro Zeile mit einem Balken von Beginn bis Ende, neben einer Tabelle. Am besten geeignet für Projektpläne und Roadmaps. In der Enterprise Edition verfügbar.
+- **Zeitleiste**: eine Linie pro Zeile mit einem Balken von Beginn bis Ende, neben einer Tabelle. Am besten geeignet für Projektpläne und Roadmaps.
 
 Siehe [Ansichten](./views.md) für die Erstellung und Konfiguration.
 
@@ -75,7 +75,7 @@ Die Kalenderansicht platziert jede Zeile am Tag ihrer Datumseigenschaft. Ziehen 
 
 ### Zeitleiste {#timeline}
 
-Die Zeitleistenansicht gibt jeder Zeile eine eigene Linie und zeichnet einen Balken von ihrem Beginn bis zu ihrem Ende. Ziehen Sie einen Balken, um ihn zu verschieben, oder ziehen Sie seine Ränder, um die Daten zu ändern. Sie eignet sich am besten für Projektpläne und Roadmaps und ist in der Enterprise Edition verfügbar. Siehe [Zeitleistenansicht](./views.md#timeline-view).
+Die Zeitleistenansicht gibt jeder Zeile eine eigene Linie und zeichnet einen Balken von ihrem Beginn bis zu ihrem Ende. Ziehen Sie einen Balken, um ihn zu verschieben, oder ziehen Sie seine Ränder, um die Daten zu ändern. Sie eignet sich am besten für Projektpläne und Roadmaps. Siehe [Zeitleistenansicht](./views.md#timeline-view).
 
 ## Berechtigungen & Zugriff
 

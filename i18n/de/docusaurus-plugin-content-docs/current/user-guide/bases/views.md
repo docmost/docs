@@ -59,7 +59,7 @@ Sie können einen Kalender wie jede andere Ansicht filtern. Zeilen sind nach Dat
 
 ## Zeitleistenansicht {#timeline-view}
 
-Die Zeitleistenansicht ordnet Zeilen entlang der Zeit an. Jede Zeile hat eine eigene Linie, und ein Balken zeigt, wann sie beginnt und endet. So planen Sie Projekte, Starts und Zeitpläne. Die Zeitleistenansicht ist in der Enterprise Edition verfügbar.
+Die Zeitleistenansicht ordnet Zeilen entlang der Zeit an. Jede Zeile hat eine eigene Linie, und ein Balken zeigt, wann sie beginnt und endet. So planen Sie Projekte, Starts und Zeitpläne.
 
 Wählen Sie in den Zeitleisteneinstellungen (Zahnradsymbol) unter **Zeitleiste nach** die Eigenschaft aus. Das kann eine Eigenschaft vom Typ **Datum**, **Erstellt am** oder **Zuletzt bearbeitet am** sein. Ein Datum mit Enddatum bestimmt die Länge des Balkens. Um Beginn und Ende in zwei Eigenschaften zu führen, schalten Sie **Separates Enddatum** ein und wählen die Eigenschaft unter **Enddatum**. Hat die Base keine Datumseigenschaft, klicken Sie auf **Datumseigenschaft erstellen**.
 

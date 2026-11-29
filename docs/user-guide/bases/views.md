@@ -59,7 +59,7 @@ You can filter a calendar like any other view. Rows are ordered by date. Times s
 
 ## Timeline View
 
-The timeline view lays rows out along time. Each row has its own line, and a bar shows when it starts and ends. Use it to plan projects, launches, and schedules. The timeline view is available in the Enterprise edition.
+The timeline view lays rows out along time. Each row has its own line, and a bar shows when it starts and ends. Use it to plan projects, launches, and schedules.
 
 In the timeline settings (gear icon), choose the property under **Timeline by**. It can be a **Date**, **Created at**, or **Last edited at** property. A Date property with an end date sets each bar's length. To keep the start and the end in two properties, turn on **Separate end date** and choose the **End date** property. If the base has no date property, click **Create date property**.
 
