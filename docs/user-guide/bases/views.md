@@ -80,6 +80,33 @@ Dragging only works with **Date** properties, because **Created at** and **Last 
 
 Sort and filter a timeline like a table. Times show in your own time zone, and dates without a time show on the same day for everyone.
 
+### Dependencies
+
+Dependencies let you say that one task can't start until another one ends. The timeline draws an arrow from the end of the blocking task to the start of the task that is waiting on it.
+
+To turn them on, open the timeline settings (gear icon) and switch on **Dependencies**. If the base has no relation to itself, Docmost creates two for you, **Blocked by** and **Blocking**. If the base already has one, choose which relation means **Waiting on**. Only people who can edit the base can turn dependencies on or change these settings.
+
+- An arrow turns red when the waiting task starts before its blocker ends, or when tasks wait on each other in a loop.
+- If the other task isn't loaded yet, is hidden by a filter, or has no dates, the arrow shows as a short stub that names that task. Stubs become full arrows as you scroll the other task into view.
+- People who can only view the base see the arrows but can't change them.
+
+If you can edit the base:
+
+- Hover a bar to see a dot at each end. Drag from the end dot onto another bar to make that task wait on this one. Drag from the start dot onto another bar to make this task wait on the other one. Linking never moves any task.
+- Click an arrow and choose **Remove dependency** to remove it.
+
+Under **When a task moves**, choose what happens to waiting tasks when you drag a bar:
+
+- **Move waiting tasks only if they'd overlap**: a waiting task moves later, only as far as needed to start after its blocker ends. Nothing moves earlier. If you drag only the start edge of a bar, nothing else moves. This is the default.
+- **Move waiting tasks by the same amount**: waiting tasks keep the gap they had and move by the same amount, earlier or later.
+- **Don't move waiting tasks**: waiting tasks stay where they are.
+
+Only dragging in the timeline moves waiting tasks. Changing dates in the table, in the row popup, or anywhere else doesn't. Waiting tasks that are hidden by a filter or not loaded yet move too.
+
+After a drag that moved other tasks, a notice shows how many moved and offers **Undo** for a few seconds. It closes as soon as you make your next change. **Undo** puts back the dates of every task that drag moved, except tasks someone else changed in the meantime, which keep their new dates. Only the person who dragged sees the notice.
+
+If tasks wait on each other in a loop, only the task you dragged moves. A very large move is refused, and nothing changes.
+
 ## Creating and Managing Views
 
 1. Click **+** next to the view tabs.

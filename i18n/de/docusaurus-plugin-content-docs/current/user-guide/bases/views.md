@@ -80,6 +80,33 @@ Ziehen funktioniert nur mit Eigenschaften vom Typ **Datum**, weil **Erstellt am*
 
 Sie können eine Zeitleiste wie eine Tabelle sortieren und filtern. Uhrzeiten erscheinen in Ihrer eigenen Zeitzone, und Daten ohne Uhrzeit stehen für alle am selben Tag.
 
+### Abhängigkeiten {#dependencies}
+
+Mit Abhängigkeiten legen Sie fest, dass eine Aufgabe erst beginnen kann, wenn eine andere endet. Die Zeitleiste zeichnet einen Pfeil vom Ende der blockierenden Aufgabe zum Beginn der Aufgabe, die darauf wartet.
+
+Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und aktivieren **Abhängigkeiten**. Hat die Base keine Relation auf sich selbst, legt Docmost zwei an, **Blockiert durch** und **Blockiert**. Hat die Base bereits eine, wählen Sie, welche Relation **Wartet auf** bedeutet. Nur Personen, die die Base bearbeiten können, können Abhängigkeiten einschalten oder diese Einstellungen ändern.
+
+- Ein Pfeil wird rot, wenn die wartende Aufgabe beginnt, bevor ihre blockierende Aufgabe endet, oder wenn Aufgaben in einer Schleife aufeinander warten.
+- Ist die andere Aufgabe noch nicht geladen, durch einen Filter ausgeblendet oder ohne Datum, erscheint der Pfeil als kurzer Stummel, der diese Aufgabe benennt. Stummel werden zu vollständigen Pfeilen, sobald Sie die andere Aufgabe durch Scrollen ins Bild holen.
+- Personen, die die Base nur ansehen dürfen, sehen die Pfeile, können sie aber nicht ändern.
+
+Wenn Sie die Base bearbeiten können:
+
+- Fahren Sie mit der Maus über einen Balken, um an jedem Ende einen Punkt zu sehen. Ziehen Sie vom Endpunkt auf einen anderen Balken, damit diese Aufgabe auf die aktuelle wartet. Ziehen Sie vom Startpunkt auf einen anderen Balken, damit die aktuelle Aufgabe auf die andere wartet. Das Verknüpfen verschiebt nie eine Aufgabe.
+- Klicken Sie auf einen Pfeil und wählen Sie **Abhängigkeit entfernen**, um ihn zu entfernen.
+
+Unter **Wenn eine Aufgabe verschoben wird** legen Sie fest, was mit wartenden Aufgaben passiert, wenn Sie einen Balken ziehen:
+
+- **Wartende Aufgaben nur verschieben, wenn sie sich überschneiden würden**: Eine wartende Aufgabe wird nach hinten verschoben, und zwar nur so weit, dass sie nach dem Ende ihrer blockierenden Aufgabe beginnt. Nichts wird nach vorn verschoben. Ziehen Sie nur den Anfang eines Balkens, wird nichts anderes verschoben. Das ist die Standardeinstellung.
+- **Wartende Aufgaben um denselben Betrag verschieben**: Wartende Aufgaben behalten ihren Abstand und werden um denselben Betrag verschoben, nach vorn oder nach hinten.
+- **Wartende Aufgaben nicht verschieben**: Wartende Aufgaben bleiben, wo sie sind.
+
+Nur das Ziehen in der Zeitleiste verschiebt wartende Aufgaben. Das Ändern von Daten in der Tabelle, im Zeilen-Popup oder anderswo tut das nicht. Wartende Aufgaben, die durch einen Filter ausgeblendet oder noch nicht geladen sind, werden ebenfalls verschoben.
+
+Nach einem Ziehen, das andere Aufgaben verschoben hat, zeigt eine Meldung, wie viele verschoben wurden, und bietet einige Sekunden lang **Rückgängig** an. Sie schließt sich, sobald Sie die nächste Änderung vornehmen. **Rückgängig** stellt die Daten aller Aufgaben wieder her, die dieses Ziehen verschoben hat, außer bei Aufgaben, die jemand inzwischen geändert hat. Diese behalten ihre neuen Daten. Nur die Person, die gezogen hat, sieht die Meldung.
+
+Warten Aufgaben in einer Schleife aufeinander, wird nur die gezogene Aufgabe verschoben. Eine sehr große Verschiebung wird abgelehnt, und nichts ändert sich.
+
 ## Ansichten erstellen und verwalten
 
 1. Klicken Sie auf **+** neben den Ansichts-Registerkarten.
