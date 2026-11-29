@@ -101,9 +101,9 @@ Unter **Wenn eine Aufgabe verschoben wird** legen Sie fest, was mit wartenden Au
 - **Wartende Aufgaben um denselben Betrag verschieben**: Wartende Aufgaben behalten ihren Abstand und werden um denselben Betrag verschoben, nach vorn oder nach hinten.
 - **Wartende Aufgaben nicht verschieben**: Wartende Aufgaben bleiben, wo sie sind.
 
-Nur das Ziehen in der Zeitleiste verschiebt wartende Aufgaben. Das Ändern von Daten in der Tabelle, im Zeilen-Popup oder anderswo tut das nicht. Wartende Aufgaben, die durch einen Filter ausgeblendet oder noch nicht geladen sind, werden ebenfalls verschoben.
+Nur das Ziehen in der Zeitleiste verschiebt wartende Aufgaben. Das Ändern von Daten in der Tabelle, in einem Datensatz oder anderswo tut das nicht. Wartende Aufgaben, die durch einen Filter ausgeblendet oder noch nicht geladen sind, werden ebenfalls verschoben.
 
-Nach einem Ziehen, das andere Aufgaben verschoben hat, zeigt eine Meldung, wie viele verschoben wurden, und bietet einige Sekunden lang **Rückgängig** an. Sie schließt sich, sobald Sie die nächste Änderung vornehmen. **Rückgängig** stellt die Daten aller Aufgaben wieder her, die dieses Ziehen verschoben hat, außer bei Aufgaben, die jemand inzwischen geändert hat. Diese behalten ihre neuen Daten. Nur die Person, die gezogen hat, sieht die Meldung.
+Nach einem Ziehen, das andere Aufgaben verschoben hat, zeigt eine Meldung, wie viele verschoben wurden, und bietet einige Sekunden lang **Rückgängig** an. Sie schließt sich auch, wenn Sie in dieser Ansicht erneut einen Balken ziehen oder eine Abhängigkeit hinzufügen oder entfernen, die Ansicht wechseln oder die Seite verlassen. **Rückgängig** stellt die Daten aller Aufgaben wieder her, die dieses Ziehen verschoben hat, außer bei Aufgaben, die seitdem geändert wurden. Diese behalten ihre neuen Daten. Nur die Person, die gezogen hat, sieht die Meldung.
 
 Warten Aufgaben in einer Schleife aufeinander, wird nur die gezogene Aufgabe verschoben. Eine sehr große Verschiebung wird abgelehnt, und nichts ändert sich.
 

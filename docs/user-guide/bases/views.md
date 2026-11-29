@@ -101,9 +101,9 @@ Under **When a task moves**, choose what happens to waiting tasks when you drag 
 - **Move waiting tasks by the same amount**: waiting tasks keep the gap they had and move by the same amount, earlier or later.
 - **Don't move waiting tasks**: waiting tasks stay where they are.
 
-Only dragging in the timeline moves waiting tasks. Changing dates in the table, in the row popup, or anywhere else doesn't. Waiting tasks that are hidden by a filter or not loaded yet move too.
+Only dragging in the timeline moves waiting tasks. Changing dates in the table, in a record, or anywhere else doesn't. Waiting tasks that are hidden by a filter or not loaded yet move too.
 
-After a drag that moved other tasks, a notice shows how many moved and offers **Undo** for a few seconds. It closes as soon as you make your next change. **Undo** puts back the dates of every task that drag moved, except tasks someone else changed in the meantime, which keep their new dates. Only the person who dragged sees the notice.
+After a drag that moved other tasks, a notice shows how many moved and offers **Undo** for a few seconds. It also closes when you next drag a bar or add or remove a dependency in that view, switch views, or leave the page. **Undo** puts back the dates of every task that drag moved, except tasks that were changed since, which keep their new dates. Only the person who dragged sees the notice.
 
 If tasks wait on each other in a loop, only the task you dragged moves. A very large move is refused, and nothing changes.
 
