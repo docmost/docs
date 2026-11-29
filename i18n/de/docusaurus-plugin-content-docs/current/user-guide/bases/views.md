@@ -93,7 +93,7 @@ Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und akt
 Wenn Sie die Base bearbeiten können:
 
 - Fahren Sie mit der Maus über einen Balken, um an jedem Ende einen Punkt zu sehen. Ziehen Sie vom Endpunkt auf einen anderen Balken, damit die andere Aufgabe auf die aktuelle wartet. Ziehen Sie vom Startpunkt auf einen anderen Balken, damit die aktuelle Aufgabe auf die andere wartet. Das Verknüpfen verschiebt nie eine Aufgabe.
-- Klicken Sie auf einen Pfeil und wählen Sie **Abhängigkeit entfernen**, um ihn zu entfernen.
+- Wählen Sie einen Abhängigkeitspfeil aus und klicken Sie dann auf das rote **×** auf der Linie, um die Abhängigkeit zu entfernen.
 
 Unter **Wenn eine Aufgabe verschoben wird** legen Sie fest, was mit wartenden Aufgaben passiert, wenn Sie einen Balken ziehen:
 

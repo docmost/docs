@@ -93,7 +93,7 @@ To turn them on, open the timeline settings (gear icon) and switch on **Dependen
 If you can edit the base:
 
 - Hover a bar to see a dot at each end. Drag from the end dot onto another bar to make that task wait on this one. Drag from the start dot onto another bar to make this task wait on the other one. Linking never moves any task.
-- Click an arrow and choose **Remove dependency** to remove it.
+- Select a dependency arrow, then click the red **×** on the line to remove that dependency.
 
 Under **When a task moves**, choose what happens to waiting tasks when you drag a bar:
 
