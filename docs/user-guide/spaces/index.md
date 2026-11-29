@@ -128,7 +128,7 @@ Workspace admins and owners find trashed spaces in **Settings** > **Spaces**. Ch
 
 To restore a space, open the actions menu on its row in the trash and click **Restore**. The space comes back exactly as it was, with its members, permissions, share links, published state and settings.
 
-Only workspace owners can delete a space permanently. Open the actions menu on the space's row in the trash, click **Permanently delete** and type the space name to confirm.
+To delete a space permanently, open the actions menu on its row in the trash, click **Permanently delete** and type the space name to confirm.
 
 > ⚠️ Permanently deleting a space removes all its pages, comments and attachments. This can't be undone.
 

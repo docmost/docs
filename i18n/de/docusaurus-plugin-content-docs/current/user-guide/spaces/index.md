@@ -128,7 +128,7 @@ Eigentümer und Administratoren des Arbeitsbereichs finden gelöschte Bereiche u
 
 Um einen Bereich wiederherzustellen, öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs und klicken Sie auf **Wiederherstellen**. Der Bereich kommt genau so zurück, wie er war, mit seinen Mitgliedern, Berechtigungen, Freigabelinks, seinem Veröffentlichungsstatus und seinen Einstellungen.
 
-Nur Eigentümer des Arbeitsbereichs können einen Bereich dauerhaft löschen. Öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs, klicken Sie auf **Endgültig löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
+Um einen Bereich dauerhaft zu löschen, öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs, klicken Sie auf **Endgültig löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
 
 > ⚠️ Beim dauerhaften Löschen eines Bereichs werden alle seine Seiten, Kommentare und Anhänge entfernt. Das lässt sich nicht rückgängig machen.
 
