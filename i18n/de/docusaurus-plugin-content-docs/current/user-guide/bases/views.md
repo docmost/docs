@@ -84,7 +84,7 @@ Sie können eine Zeitleiste wie eine Tabelle sortieren und filtern. Uhrzeiten er
 
 Mit Abhängigkeiten legen Sie fest, dass eine Aufgabe erst beginnen kann, wenn eine andere endet. Die Zeitleiste zeichnet einen Pfeil vom Ende der blockierenden Aufgabe zum Beginn der Aufgabe, die darauf wartet.
 
-Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und aktivieren **Abhängigkeiten**. Hat die Base keine Relation auf sich selbst, legt Docmost zwei an, **Blockiert durch** und **Blockiert**. Hat die Base bereits eine, wählen Sie, welche Relation **Wartet auf** bedeutet. Nur Personen, die die Base bearbeiten können, können Abhängigkeiten einschalten oder diese Einstellungen ändern.
+Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und aktivieren **Abhängigkeiten**. Hat die Base keine Relation auf sich selbst, legt Docmost zwei an, **Blockiert durch** und **Blockiert andere**. Hat die Base bereits eine, wählen Sie, welche Relation **Wartet auf** bedeutet. Nur Personen, die die Base bearbeiten können, können Abhängigkeiten einschalten oder diese Einstellungen ändern.
 
 - Ein Pfeil wird rot, wenn die wartende Aufgabe beginnt, bevor ihre blockierende Aufgabe endet, oder wenn Aufgaben in einer Schleife aufeinander warten.
 - Ist die andere Aufgabe noch nicht geladen, durch einen Filter ausgeblendet oder ohne Datum, erscheint der Pfeil als kurzer Stummel, der diese Aufgabe benennt. Stummel werden zu vollständigen Pfeilen, sobald Sie die andere Aufgabe durch Scrollen ins Bild holen.
@@ -92,7 +92,7 @@ Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und akt
 
 Wenn Sie die Base bearbeiten können:
 
-- Fahren Sie mit der Maus über einen Balken, um an jedem Ende einen Punkt zu sehen. Ziehen Sie vom Endpunkt auf einen anderen Balken, damit diese Aufgabe auf die aktuelle wartet. Ziehen Sie vom Startpunkt auf einen anderen Balken, damit die aktuelle Aufgabe auf die andere wartet. Das Verknüpfen verschiebt nie eine Aufgabe.
+- Fahren Sie mit der Maus über einen Balken, um an jedem Ende einen Punkt zu sehen. Ziehen Sie vom Endpunkt auf einen anderen Balken, damit die andere Aufgabe auf die aktuelle wartet. Ziehen Sie vom Startpunkt auf einen anderen Balken, damit die aktuelle Aufgabe auf die andere wartet. Das Verknüpfen verschiebt nie eine Aufgabe.
 - Klicken Sie auf einen Pfeil und wählen Sie **Abhängigkeit entfernen**, um ihn zu entfernen.
 
 Unter **Wenn eine Aufgabe verschoben wird** legen Sie fest, was mit wartenden Aufgaben passiert, wenn Sie einen Balken ziehen:
