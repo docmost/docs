@@ -105,7 +105,7 @@ Nur das Ziehen in der Zeitleiste verschiebt wartende Aufgaben. Das Ändern von D
 
 Nach einem Ziehen, das andere Aufgaben verschoben hat, zeigt eine Meldung, wie viele verschoben wurden, und bietet einige Sekunden lang **Rückgängig** an. Sie schließt sich auch, wenn Sie in dieser Ansicht erneut einen Balken ziehen oder eine Abhängigkeit hinzufügen oder entfernen, die Ansicht wechseln oder die Seite verlassen. **Rückgängig** stellt die Daten aller Aufgaben wieder her, die dieses Ziehen verschoben hat, außer bei Aufgaben, die seitdem geändert wurden. Diese behalten ihre neuen Daten. Nur die Person, die gezogen hat, sieht die Meldung.
 
-Warten Aufgaben in einer Schleife aufeinander, wird nur die gezogene Aufgabe verschoben. Eine sehr große Verschiebung wird abgelehnt, und nichts ändert sich.
+Würde das Ziehen Aufgaben verschieben, die in einer Schleife aufeinander warten, wird nur die gezogene Aufgabe verschoben. Eine sehr große Verschiebung wird abgelehnt, und nichts ändert sich.
 
 ## Ansichten erstellen und verwalten
 

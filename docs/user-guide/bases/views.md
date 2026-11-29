@@ -105,7 +105,7 @@ Only dragging in the timeline moves waiting tasks. Changing dates in the table, 
 
 After a drag that moved other tasks, a notice shows how many moved and offers **Undo** for a few seconds. It also closes when you next drag a bar or add or remove a dependency in that view, switch views, or leave the page. **Undo** puts back the dates of every task that drag moved, except tasks that were changed since, which keep their new dates. Only the person who dragged sees the notice.
 
-If tasks wait on each other in a loop, only the task you dragged moves. A very large move is refused, and nothing changes.
+If a drag would move tasks that wait on each other in a loop, only the task you dragged moves. A very large move is refused, and nothing changes.
 
 ## Creating and Managing Views
 
