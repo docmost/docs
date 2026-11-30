@@ -70,11 +70,15 @@ A Starter license allows up to 5 members. Active members and pending invitations
 
 When all 5 seats are in use:
 
-- You can't send new invitations, re-send an expired invitation, or reactivate a member.
+- You can't send new invitations, re-send an expired invitation or copy its link, or reactivate a member.
 - New people can't join through single sign-on.
 - People with a pending invitation can still join while fewer than 5 members are active.
 
+If you invite more people than there are free seats, none of the invitations are sent.
+
 To free a seat, deactivate a member or revoke a pending invitation. To add more people, upgrade to Business.
+
+The seat count on the **License & Edition** page shows active members only, so it doesn't include pending invitations.
 
 Starter license keys require Docmost v0.99.0 or later.
 
@@ -90,9 +94,9 @@ The new key replaces the previous one and the updated license details are displa
 
 ## License Expiry
 
-When an enterprise license expires:
+When a license expires:
 
-- Enterprise-only features become unavailable.
+- Paid features become unavailable.
 - All user accounts and content remain intact.
 - The workspace reverts to the open source edition.
 - You can continue using Docmost with the open source feature set.

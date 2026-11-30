@@ -72,11 +72,15 @@ Eine Starter-Lizenz erlaubt bis zu 5 Mitglieder. Aktive Mitglieder und offene Ei
 
 Wenn alle 5 Plätze belegt sind:
 
-- Sie können keine neuen Einladungen senden, keine abgelaufene Einladung erneut senden und kein Mitglied reaktivieren.
+- Sie können keine neuen Einladungen senden, keine abgelaufene Einladung erneut senden oder ihren Link kopieren und kein Mitglied reaktivieren.
 - Neue Personen können nicht über Single Sign-on beitreten.
 - Personen mit einer offenen Einladung können weiterhin beitreten, solange weniger als 5 Mitglieder aktiv sind.
 
+Wenn Sie mehr Personen einladen, als Plätze frei sind, wird keine der Einladungen gesendet.
+
 Um einen Platz freizugeben, deaktivieren Sie ein Mitglied oder widerrufen Sie eine offene Einladung. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
+
+Die Anzahl der Plätze auf der Seite **Lizenz & Edition** zeigt nur aktive Mitglieder und enthält keine offenen Einladungen.
 
 Starter-Lizenzschlüssel erfordern Docmost v0.99.0 oder neuer.
 
@@ -92,11 +96,11 @@ Der neue Schlüssel ersetzt den vorherigen, und die aktualisierten Lizenzdetails
 
 ## Lizenzablauf
 
-Wenn eine Enterprise-Lizenz abläuft:
+Wenn eine Lizenz abläuft:
 
-- Werden Funktionen, die nur in der Enterprise Edition verfügbar sind, unzugänglich.
+- Werden kostenpflichtige Funktionen unzugänglich.
 - Bleiben alle Benutzerkonten und Inhalte erhalten.
 - Kehrt der Arbeitsbereich zur Open-Source-Edition zurück.
 - Können Sie Docmost weiterhin mit dem Funktionsumfang der Open-Source-Edition nutzen.
 
-Um die Enterprise-Funktionen wiederherzustellen, verlängern Sie Ihre Lizenz und wenden Sie den neuen Schlüssel über **Lizenz aktualisieren** an.
+Um die kostenpflichtigen Funktionen wiederherzustellen, verlängern Sie Ihre Lizenz und wenden Sie den neuen Schlüssel über **Lizenz aktualisieren** an.
