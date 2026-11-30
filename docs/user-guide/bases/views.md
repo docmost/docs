@@ -84,7 +84,9 @@ Sort and filter a timeline like a table. Times show in your own time zone, and d
 
 Dependencies let you say that one task can't start until another one ends. The timeline draws an arrow from the end of the blocking task to the start of the task that is waiting on it.
 
-To turn them on, open the timeline settings (gear icon) and switch on **Dependencies**. If the base has no relation to itself, Docmost creates two for you, **Blocked by** and **Blocking**. If the base already has one, choose which relation means **Waiting on**. Only people who can edit the base can turn dependencies on or change these settings.
+To turn them on, hover over a task bar and click or start dragging the dot at either end. Switch on **Dependencies** in the popover that opens beside the bar. You can also use the gear icon in the timeline toolbar.
+
+If the base has no relation to itself, Docmost creates two for you, **Blocked by** and **Blocking**. If the base already has one, choose which relation means **Waiting on**. Only people who can edit the base can turn dependencies on or change these settings.
 
 - An arrow turns red when the waiting task starts before its blocker ends, or when tasks wait on each other in a loop.
 - If the other task isn't loaded yet, is hidden by a filter, or has no dates, the arrow shows as a short stub that names that task. Stubs become full arrows as you scroll the other task into view.

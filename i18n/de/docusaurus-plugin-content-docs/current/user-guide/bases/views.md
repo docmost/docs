@@ -84,7 +84,9 @@ Sie können eine Zeitleiste wie eine Tabelle sortieren und filtern. Uhrzeiten er
 
 Mit Abhängigkeiten legen Sie fest, dass eine Aufgabe erst beginnen kann, wenn eine andere endet. Die Zeitleiste zeichnet einen Pfeil vom Ende der blockierenden Aufgabe zum Beginn der Aufgabe, die darauf wartet.
 
-Zum Einschalten öffnen Sie die Zeitleisteneinstellungen (Zahnradsymbol) und aktivieren **Abhängigkeiten**. Hat die Base keine Relation auf sich selbst, legt Docmost zwei an, **Blockiert durch** und **Blockiert andere**. Hat die Base bereits eine, wählen Sie, welche Relation **Wartet auf** bedeutet. Nur Personen, die die Base bearbeiten können, können Abhängigkeiten einschalten oder diese Einstellungen ändern.
+Zum Einschalten fahren Sie mit der Maus über einen Aufgabenbalken. Klicken Sie auf einen der Punkte an den Enden des Balkens oder beginnen Sie, den Punkt zu ziehen. Aktivieren Sie **Abhängigkeiten** im Menü, das sich neben dem Balken öffnet. Diese Einstellung finden Sie auch über das Zahnradsymbol in der Symbolleiste der Zeitleiste.
+
+Hat die Base keine Relation auf sich selbst, legt Docmost zwei an, **Blockiert durch** und **Blockiert andere**. Hat die Base bereits eine, wählen Sie, welche Relation **Wartet auf** bedeutet. Nur Personen, die die Base bearbeiten können, können Abhängigkeiten einschalten oder diese Einstellungen ändern.
 
 - Ein Pfeil wird rot, wenn die wartende Aufgabe beginnt, bevor ihre blockierende Aufgabe endet, oder wenn Aufgaben in einer Schleife aufeinander warten.
 - Ist die andere Aufgabe noch nicht geladen, durch einen Filter ausgeblendet oder ohne Datum, erscheint der Pfeil als kurzer Stummel, der diese Aufgabe benennt. Stummel werden zu vollständigen Pfeilen, sobald Sie die andere Aufgabe durch Scrollen ins Bild holen.
