@@ -78,6 +78,8 @@ If you invite more people than there are free seats, none of the invitations are
 
 To free a seat, deactivate a member or revoke a pending invitation. To add more people, upgrade to Business.
 
+If more members are active than your Starter license allows, paid features switch off until you deactivate members. The **License & Edition** page shows the license as over its seat limit.
+
 The seat count on the **License & Edition** page shows active members only, so it doesn't include pending invitations.
 
 Starter license keys require Docmost v0.99.0 or later.

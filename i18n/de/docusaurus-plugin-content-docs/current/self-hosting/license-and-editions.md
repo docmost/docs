@@ -80,6 +80,8 @@ Wenn Sie mehr Personen einladen, als Plätze frei sind, wird keine der Einladung
 
 Um einen Platz freizugeben, deaktivieren Sie ein Mitglied oder widerrufen Sie eine offene Einladung. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
 
+Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen deaktiviert, bis Sie Mitglieder deaktivieren. Die Seite **Lizenz & Edition** zeigt die Lizenz dann als über dem Platzlimit an.
+
 Die Anzahl der Plätze auf der Seite **Lizenz & Edition** zeigt nur aktive Mitglieder und enthält keine offenen Einladungen.
 
 Starter-Lizenzschlüssel erfordern Docmost v0.99.0 oder neuer.
