@@ -90,6 +90,6 @@ Workspace owners and admins see a reminder at the top of Docmost before the lice
 
 You can dismiss the earlier reminders, but each one comes back at the next date. The last one can't be dismissed.
 
-Paid features keep working for a grace period after expiry: 30 days for paid licenses, 10 days for trials. During this time the reminder shows the date the paid features stop. When the grace period ends, paid features turn off.
+Paid features keep working for a grace period after expiry: 30 days for paid licenses, 10 days for trials. During this time the reminder shows the date paid features become read-only.
 
 The reminder stays until you apply a new license key with **Update license**, or remove the expired key with **Remove license** to continue on the open source edition.

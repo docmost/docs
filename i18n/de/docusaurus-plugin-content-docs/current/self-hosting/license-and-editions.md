@@ -85,6 +85,6 @@ Eigentümer und Administratoren des Arbeitsbereichs sehen vor Ablauf der Lizenz 
 
 Die früheren Erinnerungen können Sie schließen, sie erscheinen aber zum nächsten Termin erneut. Die letzte Erinnerung lässt sich nicht schließen.
 
-Nach dem Ablaufdatum folgt eine Kulanzfrist, in der die kostenpflichtigen Funktionen weiterhin verfügbar sind: 30 Tage bei bezahlten Lizenzen und 10 Tage bei Testversionen. In dieser Zeit zeigt die Erinnerung das Datum, an dem sie abgeschaltet werden. Mit dem Ende der Kulanzfrist werden die kostenpflichtigen Funktionen deaktiviert.
+Nach dem Ablaufdatum folgt eine Kulanzfrist, in der die kostenpflichtigen Funktionen weiterhin verfügbar sind: 30 Tage bei bezahlten Lizenzen und 10 Tage bei Testversionen. In dieser Zeit zeigt die Erinnerung das Datum, an dem die kostenpflichtigen Funktionen schreibgeschützt werden.
 
 Die Erinnerung bleibt, bis Sie einen neuen Lizenzschlüssel über **Lizenz aktualisieren** eingeben oder den abgelaufenen Schlüssel über **Lizenz entfernen** löschen, um mit der Open-Source-Edition weiterzuarbeiten.
