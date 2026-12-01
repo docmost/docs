@@ -68,21 +68,18 @@ Sie können die **Lizenz aktualisieren**, um den aktuellen Schlüssel durch eine
 
 ## Mitgliederlimit bei Starter
 
-Eine Starter-Lizenz erlaubt bis zu 5 Mitglieder. Aktive Mitglieder und offene Einladungen zählen zum Limit, deaktivierte Mitglieder nicht.
+Eine Starter-Lizenz erlaubt bis zu 5 aktive Mitglieder. Offene Einladungen belegen erst einen Platz, wenn die Person beitritt, und deaktivierte Mitglieder zählen nicht.
 
 Wenn alle 5 Plätze belegt sind:
 
 - Sie können keine neuen Einladungen senden, keine abgelaufene Einladung erneut senden oder ihren Link kopieren und kein Mitglied reaktivieren.
-- Neue Personen können nicht über Single Sign-on beitreten.
-- Personen mit einer offenen Einladung können weiterhin beitreten, solange weniger als 5 Mitglieder aktiv sind.
+- Niemand kann mehr beitreten, weder mit einer Einladung noch über Single Sign-on.
 
-Wenn Sie mehr Personen einladen, als Plätze frei sind, wird keine der Einladungen gesendet.
+Versuchen mehr Personen beizutreten, als Plätze frei sind, erhalten die zuerst Beitretenden die Plätze.
 
-Um einen Platz freizugeben, deaktivieren Sie ein Mitglied oder widerrufen Sie eine offene Einladung. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
+Um einen Platz freizugeben, deaktivieren Sie ein Mitglied. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
 
 Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen deaktiviert, bis Sie Mitglieder deaktivieren. Die Seite **Lizenz & Edition** zeigt die Lizenz dann als über dem Platzlimit an.
-
-Die Anzahl der Plätze auf der Seite **Lizenz & Edition** zeigt nur aktive Mitglieder und enthält keine offenen Einladungen.
 
 Starter-Lizenzschlüssel erfordern Docmost v0.99.0 oder neuer.
 

@@ -66,21 +66,18 @@ You can **Update license** to replace the current key with a new one, or **Remov
 
 ## Starter Member Limit
 
-A Starter license allows up to 5 members. Active members and pending invitations both count toward the limit. Deactivated members don't.
+A Starter license allows up to 5 active members. Pending invitations don't take a seat until the person joins, and deactivated members don't count.
 
-When all 5 seats are in use:
+When all 5 seats are taken:
 
 - You can't send new invitations, re-send an expired invitation or copy its link, or reactivate a member.
-- New people can't join through single sign-on.
-- People with a pending invitation can still join while fewer than 5 members are active.
+- Nobody else can join, with an invitation or through single sign-on.
 
-If you invite more people than there are free seats, none of the invitations are sent.
+If more people try to join than there are free seats, whoever joins first gets them.
 
-To free a seat, deactivate a member or revoke a pending invitation. To add more people, upgrade to Business.
+To free a seat, deactivate a member. To add more people, upgrade to Business.
 
 If more members are active than your Starter license allows, paid features switch off until you deactivate members. The **License & Edition** page shows the license as over its seat limit.
-
-The seat count on the **License & Edition** page shows active members only, so it doesn't include pending invitations.
 
 Starter license keys require Docmost v0.99.0 or later.
 
