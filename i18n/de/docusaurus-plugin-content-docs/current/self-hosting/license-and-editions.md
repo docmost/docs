@@ -22,13 +22,13 @@ Die Starter Edition ist eine kostenlose Lizenz mit allen Funktionen der Business
 
 ### Business
 
-Die Business Edition umfasst alles aus der Open-Source-Edition sowie zusätzliche Funktionen für Unternehmen, die erweiterte Funktionalität und Kontrollen benötigen.
+Die Business Edition umfasst alles aus der Open-Source-Edition sowie zusätzliche Funktionen und Steuerungsmöglichkeiten für Unternehmen.
 
 ### Enterprise
 
 Die Enterprise Edition umfasst alles aus der Business Edition sowie erweiterte Sicherheits-, Compliance- und Governance-Funktionen für größere Organisationen, etwa Audit-Logs, SIEM-Integration und Seitenverifizierung.
 
-Für die Aktivierung von Starter-, Business- oder Enterprise-Funktionen ist ein gültiger Lizenzschlüssel erforderlich.
+Sie benötigen einen gültigen Lizenzschlüssel, um Starter-, Business- oder Enterprise-Funktionen freizuschalten.
 
 ## Funktionsvergleich
 
@@ -75,11 +75,11 @@ Wenn alle 5 Plätze belegt sind:
 - Sie können keine neuen Einladungen senden, keine abgelaufene Einladung erneut senden oder ihren Link kopieren und kein Mitglied reaktivieren.
 - Niemand kann mehr beitreten, weder mit einer Einladung noch über Single Sign-on.
 
-Versuchen mehr Personen beizutreten, als Plätze frei sind, erhalten die zuerst Beitretenden die Plätze.
+Wollen mehr Personen beitreten, als Plätze frei sind, bekommen diejenigen einen Platz, die zuerst beitreten.
 
 Um einen Platz freizugeben, deaktivieren Sie ein Mitglied. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
 
-Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen deaktiviert, bis Sie Mitglieder deaktivieren. Die Seite **Lizenz & Edition** zeigt die Lizenz dann als über dem Platzlimit an.
+Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen unzugänglich, bis Sie Mitglieder deaktivieren. Administratoren sehen oben in der App eine Warnung, und auf der Seite **Lizenz & Edition** ist die Anzahl der Plätze als überschritten markiert.
 
 Starter-Lizenzschlüssel erfordern Docmost v0.99.0 oder neuer.
 

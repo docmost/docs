@@ -71,13 +71,13 @@ A Starter license allows up to 5 active members. Pending invitations don't take 
 When all 5 seats are taken:
 
 - You can't send new invitations, re-send an expired invitation or copy its link, or reactivate a member.
-- Nobody else can join, with an invitation or through single sign-on.
+- Nobody else can join, whether by invitation or through single sign-on.
 
 If more people try to join than there are free seats, whoever joins first gets them.
 
 To free a seat, deactivate a member. To add more people, upgrade to Business.
 
-If more members are active than your Starter license allows, paid features switch off until you deactivate members. The **License & Edition** page shows the license as over its seat limit.
+If more members are active than your Starter license allows, paid features become unavailable until you deactivate members. Admins see a warning at the top of the app, and the **License & Edition** page marks the seat count as over the limit.
 
 Starter license keys require Docmost v0.99.0 or later.
 
