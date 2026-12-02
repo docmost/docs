@@ -8,6 +8,8 @@ tags:
 
 Audit-Protokolle zeichnen sicherheitsrelevante und administrative Aktivitäten in Ihrem Arbeitsbereich auf, darunter Anmeldungen, Änderungen an Mitgliedschaften, Berechtigungen, Freigaben und Integrationseinstellungen. Audit-Protokolle und SIEM-Streaming sind in der Enterprise-Edition verfügbar und können von Arbeitsbereich-Eigentümern verwaltet werden.
 
+Fehlgeschlagene Anmeldeversuche mit Passwort für Konten in Ihrem Arbeitsbereich werden ebenfalls aufgezeichnet, zusammen mit dem Grund. Fehlgeschlagene SSO- und LDAP-Anmeldungen werden stattdessen von Ihrem Identitätsanbieter bzw. Verzeichnisdienst protokolliert.
+
 ## Audit-Protokolle anzeigen {#view-audit-logs}
 
 1. Öffnen Sie **Einstellungen** > **Audit-Protokolle & SIEM**.

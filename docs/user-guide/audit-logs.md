@@ -8,6 +8,8 @@ tags:
 
 Audit logs record security and administrative activity in your workspace, including sign-ins, membership changes, permissions, sharing, and integration settings. Audit logs and SIEM streaming are available in the Enterprise edition and can be managed by workspace owners.
 
+Failed password sign-ins for accounts in your workspace are recorded too, along with the reason. SSO and LDAP sign-in failures are logged by your identity provider or directory instead.
+
 ## View audit logs
 
 1. Open **Settings** > **Audit logs & SIEM**.
