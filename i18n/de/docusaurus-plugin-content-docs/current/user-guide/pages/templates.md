@@ -58,7 +58,7 @@ Um einen Platzhalter zu ändern, klicken Sie darauf, bearbeiten Sie die Anweisun
 
 Klicken Sie auf einer Seite, die aus einer Vorlage erstellt wurde, auf einen Platzhalter und beginnen Sie zu schreiben. Die Anweisung verschwindet und Ihr Text tritt an ihre Stelle, mit der Formatierung des umgebenden Textes. Einfügen funktioniert genauso. Mit `Tab` springen Sie in einer Tabelle in die nächste Zelle, direkt zu deren erstem Platzhalter.
 
-Platzhalter sind nur beim Bearbeiten einer Seite und in der Vorschau einer Vorlage sichtbar. Im Lesemodus, auf freigegebenen Seiten und in Suchergebnissen erscheinen sie nicht. Beim Kopieren, Exportieren oder Drucken einer Seite werden sie weggelassen.
+Platzhalter sind nur beim Bearbeiten einer Seite und in der Vorschau einer Vorlage sichtbar. Im Anzeigemodus, auf freigegebenen Seiten und in Suchergebnissen erscheinen sie nicht. Beim Kopieren, Exportieren oder Drucken einer Seite werden sie weggelassen.
 
 ## Variablen {#variables}
 

@@ -45,7 +45,7 @@ Docmost unterstützt Bereiche. Sie können je nach Bedarf Bereiche für verschie
 - **Markdown-Tastenkürzel**: Geben Sie Markdown-Syntax direkt im Editor ein, und sie wird automatisch in Rich Text umgewandelt.
 - **Tastenkombinationen**: Vollständiger Satz an Tastenkombinationen für Formatierung, Navigation und Editor-Aktionen.
 - **Dunkler Modus**: Wechseln Sie zwischen hellem, dunklem und systemabhängigem Design.
-- **Lese-/Bearbeitungsmodus**: Legen Sie einen Standard-Seitenmodus fest, um versehentliche Änderungen zu verhindern.
+- **Anzeige-/Bearbeitungsmodus**: Legen Sie einen Standard-Seitenmodus fest, um versehentliche Änderungen zu verhindern.
 - **Übersetzungen**: Verfügbar in mehr als 12 Sprachen. 🇺🇸 🇨🇳 🇫🇷 🇩🇪 🇮🇹 🇯🇵 🇰🇷 🇧🇷 🇷🇺 🇪🇸 🇳🇱 🇺🇦
 
 ## Authentifizierung

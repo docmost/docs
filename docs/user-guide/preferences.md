@@ -30,8 +30,8 @@ You can also change this preference from the page menu (`…`) using **Full widt
 
 Choose the default mode when opening a page:
 
-- **Edit** — Pages open in edit mode, ready for changes.
-- **Read** — Pages open in read-only mode. This helps avoid accidental edits. You can switch to edit mode from the page toolbar when needed.
+- **Editing** — Pages open in edit mode, ready for changes.
+- **Viewing** — Pages open in read-only mode. This helps avoid accidental edits. You can switch to edit mode from the page toolbar when needed.
 
 ## Fixed Editor Toolbar
 

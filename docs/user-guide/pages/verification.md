@@ -107,11 +107,11 @@ Pages that were approved or verified before this feature have no saved approved 
 
 ## Editing a verified page
 
-Pages that are **Verified**, **Review needed**, **Approved** or **In approval** open in read mode for everyone, even if your default page edit mode is Edit.
+Pages that are **Verified**, **Review needed**, **Approved** or **In approval** open in view mode for everyone, even if your default page edit mode is **Editing**.
 
-To edit such a page, select **Edit** in the page header and confirm. Edit mode applies only to that page until you leave it. Your default page edit mode and other pages are not affected.
+To edit such a page, click **Viewing** in the page header, select **Editing** and confirm. Edit mode applies only to that page until you leave it. Your default page edit mode and other pages are not affected.
 
-If someone verifies or approves the page, or submits it for approval, while you have it open, the page switches back to read mode.
+If someone verifies or approves the page, or submits it for approval, while you have it open, the page switches back to view mode.
 
 ## Verified pages list
 

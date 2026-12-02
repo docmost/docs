@@ -30,7 +30,7 @@ You can also drag and drop pages in the sidebar to rearrange or nest them under 
 
 At the top of every page you will find:
 
-- **Edit / Read** toggle - Switch between editing and read-only mode.
+- **Editing / Viewing** menu - Switch between editing and read-only mode.
 - **Share** - Manage public sharing settings for the page (when enabled at the workspace level).
 - **Comments** - Open the comments panel to view, add, or resolve comments.
 - **Table of contents** - Open the table of contents sidebar, auto-generated from headings.
