@@ -8,7 +8,7 @@ tags:
 
 A view is a saved way of looking at the rows in a base. Each view remembers its own filters, sorts, visible properties, column layout, and grouping, so you can keep a table for editing and a board for tracking the same records. Views appear as tabs above the base. Click a tab to switch to it.
 
-A base supports four view types: **Table**, **Kanban**, **Calendar**, and **Timeline**.
+A base supports three view types: **Table**, **Kanban**, and **Calendar**.
 
 ## Table View
 
@@ -57,35 +57,12 @@ Dragging only works with a **Date** property, because **Created at** and **Last 
 
 You can filter a calendar like any other view. Rows are ordered by date. Times show in your own time zone, and dates without a time show on the same day for everyone.
 
-## Timeline View
-
-The timeline view lays rows out along time. Each row has its own line, and a bar shows when it starts and ends. Use it to plan projects, launches, and schedules.
-
-In the timeline settings (gear icon), choose the property under **Timeline by**. It can be a **Date**, **Created at**, or **Last edited at** property. A Date property with an end date sets each bar's length. To keep the start and the end in two properties, turn on **Separate end date** and choose the **End date** property. If the base has no date property, click **Create date property**.
-
-- Choose a zoom level from the menu next to **Today**: **Hours**, **Day**, **Week**, **2 weeks**, **Month**, **Quarter**, **Year**, or **5 years**. Use **Today** and the arrows to move through time, or scroll sideways.
-- The table on the left lists every row, including rows without dates. Hide or show it with the arrows at its top, drag its edge to resize it, and choose its columns under **Table properties**. On small screens the table starts hidden.
-- Each bar shows the row's title. Choose more properties for the bars under **Bar properties**.
-- When a bar is outside the dates on screen, an arrow appears at the edge of its line. Click it to jump to the bar.
-- Hover a bar to see its start and end dates above the timeline.
-
-If you can edit the base:
-
-- Drag a bar to move it. Drag its left or right edge to change the start or the end.
-- On the line of a row without dates, click to give it a date, or drag to give it a date range.
-- Click **New** at the bottom to add a row. Click or drag on that line to add a row with dates.
-- Changes to the zoom, **Timeline by**, the table, and **Bar properties** are saved for everyone.
-
-Dragging only works with **Date** properties, because **Created at** and **Last edited at** are filled in automatically. Click a bar to open its row.
-
-Sort and filter a timeline like a table. Times show in your own time zone, and dates without a time show on the same day for everyone.
-
 ## Creating and Managing Views
 
 1. Click **+** next to the view tabs.
-2. Choose **Table**, **Kanban**, **Calendar**, or **Timeline**.
+2. Choose **Table**, **Kanban**, or **Calendar**.
 3. For a Kanban view, pick the Select or Status property to group by. If the base has exactly one such property, it is used automatically.
-4. For a Calendar or Timeline view, pick the date property. If the base has exactly one Date property, it is used automatically.
+4. For a Calendar view, pick the date property. If the base has exactly one Date property, it is used automatically.
 
 To rename, reorder, or delete a view, use its tab.
 
