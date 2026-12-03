@@ -17,7 +17,7 @@ Docmost unterstützt Bereiche. Sie können je nach Bedarf Bereiche für verschie
 ## Funktionen
 
 - **Kollaborativer Echtzeit-Editor**: Arbeiten Sie gemeinsam in Echtzeit an Seiten.
-- **Bases** (Tabellen- und Kanban-Ansichten) (Enterprise): Organisieren Sie Inhalte als strukturierte Datenbanken mit Eigenschaften, Filtern, Sortierungen und Formeln.
+- **Bases** (Tabellen-, Kanban-, Kalender- und Zeitleisten-Ansichten) (Enterprise): Organisieren Sie Inhalte als strukturierte Datenbanken mit Eigenschaften, Filtern, Sortierungen und Formeln.
 - **Bereiche**: Organisieren Sie Ihre Seiten nach Team, Projekten oder Abteilungen für eine bessere Zusammenarbeit.
 - **Berechtigungsverwaltung**: Steuern Sie den Zugriff auf Inhalte einfach mit intuitiven Berechtigungen auf Arbeitsbereichs- und Bereichsebene.
 - **Gruppen**: Gewähren Sie Benutzern einheitliche Berechtigungen über Gruppen.
@@ -55,7 +55,7 @@ Docmost unterstützt Bereiche. Sie können je nach Bedarf Bereiche für verschie
 - MFA über TOTP (Enterprise)
 
 ## Funktionen der Enterprise Edition
-- **Bases** (Tabellen- und Kanban-Ansichten) — Organisieren Sie Inhalte als strukturierte Datenbanken mit Eigenschaften, Filtern, Sortierungen und Formeln.
+- **Bases** (Tabellen-, Kanban-, Kalender- und Zeitleisten-Ansichten) — Organisieren Sie Inhalte als strukturierte Datenbanken mit Eigenschaften, Filtern, Sortierungen und Formeln.
 - **SSO** (SAML 2.0 / OIDC) — Integrieren Sie Microsoft Entra ID, Okta, OneLogin und mehr.
 - **LDAP** — Authentifizieren Sie Benutzer gegen Ihr LDAP-Verzeichnis.
 - **SCIM-Bereitstellung** — Automatisieren Sie die Bereitstellung, Aktualisierung und Deaktivierung von Benutzern und Gruppen über Ihren Identitätsanbieter.
