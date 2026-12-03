@@ -25,7 +25,7 @@ Each member can have one personal space. It's added to your favorites. To open i
 
 ## Who can see it
 
-When you create it, you're its only member, with **Full Access**. Workspace owners and admins can't see your personal space or its pages.
+When you create it, you're its only member, with **Full Access**. Workspace owners and admins can't see your personal space or its pages. If you delete your personal space, workspace admins and owners see its name in the trash.
 
 To share it, add people or groups in **Space Settings** > **Members**, like in any other [space](/user-guide/spaces#adding-members-to-a-space).
 

@@ -25,7 +25,7 @@ Aktivieren Sie die Option **Export deaktivieren**, damit niemand Inhalte exporti
 
 ## Aufbewahrungsdauer des Papierkorbs {#trash-retention}
 
-Docmost löscht Seiten endgültig, die länger als die **Aufbewahrungsdauer des Papierkorbs** im Papierkorb liegen, zusammen mit ihren Unterseiten und Anhängen. Standardmäßig sind das 30 Tage.
+Docmost löscht Seiten und Bereiche endgültig, die länger als die **Aufbewahrungsdauer des Papierkorbs** im Papierkorb liegen, zusammen mit ihren Unterseiten und Anhängen. Standardmäßig sind das 30 Tage.
 
 Um den Wert zu ändern, geben Sie eine Zahl ein, wählen Sie **Tage**, **Monate** oder **Jahre** und klicken Sie auf **Speichern**. Diese Einstellung erfordert die Enterprise-Edition.
 
