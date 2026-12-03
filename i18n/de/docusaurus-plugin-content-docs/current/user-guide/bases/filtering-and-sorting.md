@@ -6,7 +6,7 @@ tags:
 
 # Filtern und Sortieren
 
-Filter und Sortierungen werden in der Ansicht gespeichert, sodass jede Ansicht einen anderen Ausschnitt derselben Base zeigen kann. Filter gelten sowohl für Tabellen- als auch für Kanban-Ansichten. Die Sortierung ordnet die Zeilen in einer Tabellenansicht.
+Filter und Sortierungen werden in der Ansicht gespeichert, sodass jede Ansicht einen anderen Ausschnitt derselben Base zeigen kann. Filter gelten für alle Ansichtstypen — Tabelle, Kanban, Kalender und Zeitleiste. Die Sortierung ordnet die Zeilen in einer Tabellenansicht.
 
 :::note
 Filter und Sortierungen werden jedes Mal ausgeführt, wenn eine Ansicht geladen wird. Bei einer großen Base können viele Bedingungen oder Sortierregeln das Laden einer Ansicht verlangsamen.

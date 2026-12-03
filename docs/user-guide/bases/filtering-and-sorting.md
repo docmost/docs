@@ -6,7 +6,7 @@ tags:
 
 # Filtering and Sorting
 
-Filters and sorts are saved on the view, so each view can show a different slice of the same base. Filters apply to both table and Kanban views. Sorting orders the rows in a table view.
+Filters and sorts are saved on the view, so each view can show a different slice of the same base. Filters apply to all view types — table, Kanban, Calendar, and Timeline. Sorting orders the rows in a table view.
 
 :::note
 Filters and sorts run every time a view loads. On a large base, many conditions or sort rules can make a view slower to load.
