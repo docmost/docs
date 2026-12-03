@@ -31,8 +31,16 @@
     "message": "Seiten",
     "description": "The label for category Pages in sidebar tutorialSidebar"
   },
+  "sidebar.tutorialSidebar.category.Editor": {
+    "message": "Editor",
+    "description": "The label for category Editor in sidebar tutorialSidebar"
+  },
   "sidebar.tutorialSidebar.category.Bases": {
     "message": "Bases",
     "description": "The label for category Bases in sidebar tutorialSidebar"
+  },
+  "sidebar.tutorialSidebar.category.Spaces": {
+    "message": "Bereiche",
+    "description": "The label for category Spaces in sidebar tutorialSidebar"
   }
 }

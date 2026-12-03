@@ -31,7 +31,7 @@ Sie können diese Einstellung auch über das Seitenmenü (`…`) mit der Option 
 Wählen Sie den Standardmodus beim Öffnen einer Seite:
 
 - **Bearbeiten** — Seiten werden im Bearbeitungsmodus geöffnet, bereit für Änderungen.
-- **Lesen** — Seiten werden im schreibgeschützten Modus geöffnet. Dies hilft, versehentliche Änderungen zu vermeiden. Bei Bedarf können Sie über die Seiten-Symbolleiste in den Bearbeitungsmodus wechseln.
+- **Anzeigen** — Seiten werden im schreibgeschützten Modus geöffnet. Dies hilft, versehentliche Änderungen zu vermeiden. Bei Bedarf können Sie über die Seiten-Symbolleiste in den Bearbeitungsmodus wechseln.
 
 ## Fixierte Editor-Symbolleiste {#fixed-editor-toolbar}
 
