@@ -45,7 +45,7 @@ Docmost has support for Spaces. You can create Spaces for different teams, proje
 - **Markdown Shortcuts**: Type Markdown syntax directly in the editor and it converts to rich text automatically.
 - **Keyboard Shortcuts**: Full set of keyboard shortcuts for formatting, navigation, and editor actions.
 - **Dark Mode**: Switch between light, dark, and system themes.
-- **Read/Edit Mode**: Set a default page mode to prevent accidental edits.
+- **View/Edit Mode**: Set a default page mode to prevent accidental edits.
 - **Translations**: Available in 12+ languages. 🇺🇸 🇨🇳 🇫🇷 🇩🇪 🇮🇹 🇯🇵 🇰🇷 🇧🇷 🇷🇺 🇪🇸 🇳🇱 🇺🇦
 
 ## Authentication

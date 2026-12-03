@@ -59,6 +59,9 @@ Wählen Sie **Filter > Nur verifizierte**, um nur Seiten mit dem Status **Verifi
 Seiten mit einem dieser Status zeigen in den Suchergebnissen ein Verifizierungssymbol vor ihrem Titel, auch wenn der Filter nicht aktiv ist.
 
 Nur verifizierte gehört zur [Seitenverifizierung](/user-guide/pages/verification), für die eine aktive Enterprise-Lizenz erforderlich ist.
+### Archivierte Bereiche {#archived-spaces}
+
+Die Suche lässt Seiten in [archivierten Bereichen](/user-guide/spaces#archiving-a-space) aus. Um sie einzubeziehen, wählen Sie **Filter** und aktivieren Sie **Archivierte einschließen**. Ergebnisse aus archivierten Bereichen sind mit **Archiviert** gekennzeichnet. Archivierte Bereiche werden nie für AI Answers verwendet.
 
 ## AI Answers
 
