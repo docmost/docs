@@ -10,6 +10,8 @@ Browse and search Box, embed files, and display folders as lists or galleries in
 
 ## Set up
 
+To register the app, use a Box enterprise account with Developer Console access or sign up for a dedicated [Box Developer account](https://account.box.com/signup/developer). A regular Box Individual account is not the same as a Developer account.
+
 ### Register the app
 
 1. Open the [Box Developer Console](https://app.box.com/developers/console). Choose **New App**, select **User** for OAuth 2.0, and create the app. See [Box's OAuth setup guide](https://developer.box.com/guides/authentication/oauth2/oauth2-setup).
@@ -78,6 +80,7 @@ Box organization subdomains are also supported. A shared link does not replace t
 
 | Problem | Solution |
 |---------|----------|
+| Box cannot save the app configuration and returns **Unexpected error** | Check that you are signed in with a Box Developer account or an enterprise account with Developer Console access. If saving still fails, contact Box Support with the app ID and failed request details. |
 | Box is missing from **Connections** | A workspace administrator must [install Box](/self-hosting/integrations#install-and-connect). Check that the workspace has an Enterprise license. |
 | Installation reports a missing environment variable | Set both Box credentials and restart Docmost. Use the app's client ID and secret. |
 | OAuth fails or the redirect URI is rejected | Check the app type, credentials, `root_readonly` scope, and callback URL against `APP_URL`. |

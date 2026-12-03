@@ -10,6 +10,8 @@ Durchsuchen Sie Box, betten Sie Dateien ein und zeigen Sie Ordner als Listen ode
 
 ## Einrichtung {#set-up}
 
+Verwenden Sie zum Registrieren der App ein Box-Enterprise-Konto mit Zugriff auf die Developer Console oder erstellen Sie ein eigenes [Box-Developer-Konto](https://account.box.com/signup/developer). Ein reguläres Box-Individual-Konto ist nicht dasselbe wie ein Developer-Konto.
+
 ### App registrieren {#register-the-app}
 
 1. Öffnen Sie die [Box Developer Console](https://app.box.com/developers/console). Wählen Sie **New App**, dann **User** für OAuth 2.0 und erstellen Sie die App. Siehe [OAuth-Einrichtung bei Box](https://developer.box.com/guides/authentication/oauth2/oauth2-setup).
@@ -78,6 +80,7 @@ Box-Subdomains von Organisationen werden ebenfalls unterstützt. Ein Freigabelin
 
 | Problem | Lösung |
 |---------|--------|
+| Box kann die App-Konfiguration nicht speichern und meldet **Unexpected error** | Prüfen Sie, ob Sie mit einem Box-Developer-Konto oder einem Enterprise-Konto mit Zugriff auf die Developer Console angemeldet sind. Falls das Speichern weiterhin fehlschlägt, wenden Sie sich mit der App-ID und den Details der fehlgeschlagenen Anfrage an den Box-Support. |
 | Box fehlt unter **Verbindungen** | Ein Arbeitsbereich-Administrator muss [Box installieren](/self-hosting/integrations#install-and-connect). Prüfen Sie, ob der Arbeitsbereich eine Enterprise-Lizenz hat. |
 | Bei der Installation fehlt eine Umgebungsvariable | Setzen Sie beide Box-Zugangsdaten und starten Sie Docmost neu. Verwenden Sie Client-ID und Client-Secret der App. |
 | OAuth schlägt fehl oder die Weiterleitungs-URI wird abgelehnt | Prüfen Sie App-Typ, Zugangsdaten, die Berechtigung `root_readonly` und die Callback-URL anhand von `APP_URL`. |
