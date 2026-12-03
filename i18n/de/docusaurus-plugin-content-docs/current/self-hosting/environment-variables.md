@@ -206,10 +206,6 @@ Integrationen wie das SIEM-Streaming lassen den Server Anfragen an URLs senden, 
 |----------------------------|----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `ALLOWED_PRIVATE_NETWORKS` | `all,127.0.0.0/8,::1/128`  | `none` (Standard) lehnt private, Loopback- und reservierte Ziele ab. `all` erlaubt private Netzwerke (10.x, 172.16-31.x, 192.168.x, 100.64.x, IPv6 Unique Local). Eine durch Kommas getrennte Liste von CIDR-Bereichen, jeweils optional mit Port (`192.168.1.20/32:8088`), erlaubt nur diese Bereiche. Nach `all` aufgeführte Bereiche kommen hinzu, zum Beispiel Loopback für einen Collector auf derselben Maschine. |
 
-Linkvorschauen verwenden diese Variable nicht. Sie rufen nie private, Loopback- oder reservierte Adressen ab, daher zeigen Links auf Intranetseiten nur ihre Adresse.
-
-Wenn `HTTP_PROXY` oder `HTTPS_PROXY` gesetzt ist, laufen Linkvorschauen über den Proxy. Docmost löst jeden Host trotzdem vorher selbst auf und prüft ihn, der Server braucht daher funktionierendes DNS für öffentliche Hostnamen. Der Proxy löst den Host selbst erneut auf, sperren Sie private und Loopback-Bereiche daher zusätzlich am Proxy.
-
 ## Telemetrie
 Wir erfassen anonym die aktive Version, die Anzahl der Benutzer, die Anzahl der Seiten sowie die Anzahl der Bereiche und Arbeitsbereiche.
 
