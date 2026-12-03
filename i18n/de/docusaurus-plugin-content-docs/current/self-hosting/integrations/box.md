@@ -73,6 +73,7 @@ HTML-, Markdown- und Word-Exporte enthalten Links zu Box statt Kopien der extern
 | Link | Beispiel |
 |------|----------|
 | Datei | `https://app.box.com/file/123456789` |
+| Box-Notiz | `https://app.box.com/notes/123456789` |
 | Ordner | `https://app.box.com/folder/123456789` |
 | Freigegebene Datei oder freigegebener Ordner | `https://app.box.com/s/abc123` |
 

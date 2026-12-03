@@ -73,6 +73,7 @@ HTML, Markdown, and Word exports contain links to Box rather than copies of the 
 | Link | Example |
 |------|---------|
 | File | `https://app.box.com/file/123456789` |
+| Box Note | `https://app.box.com/notes/123456789` |
 | Folder | `https://app.box.com/folder/123456789` |
 | Shared file or folder | `https://app.box.com/s/abc123` |
 
