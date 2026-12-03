@@ -107,11 +107,11 @@ Seiten, die vor dieser Funktion genehmigt oder verifiziert wurden, haben keine g
 
 ## Eine verifizierte Seite bearbeiten
 
-Seiten mit dem Status **Verifiziert**, **Prüfung erforderlich**, **Genehmigt** oder **In Genehmigung** öffnen sich für alle im Lesemodus, auch wenn Ihr Standard-Bearbeitungsmodus für Seiten **Bearbeiten** ist.
+Seiten mit dem Status **Verifiziert**, **Prüfung erforderlich**, **Genehmigt** oder **In Genehmigung** öffnen sich für alle im Anzeigemodus, auch wenn Ihr Standard-Bearbeitungsmodus für Seiten **Bearbeiten** ist.
 
-Um eine solche Seite zu bearbeiten, wählen Sie in der Seitenkopfzeile **Bearbeiten** und bestätigen Sie. Der Bearbeitungsmodus gilt nur für diese Seite, bis Sie sie verlassen. Ihr Standard-Bearbeitungsmodus und andere Seiten bleiben unverändert.
+Um eine solche Seite zu bearbeiten, klicken Sie in der Seitenkopfzeile auf **Anzeigen**, wählen Sie **Bearbeiten** und bestätigen Sie. Der Bearbeitungsmodus gilt nur für diese Seite, bis Sie sie verlassen. Ihr Standard-Bearbeitungsmodus und andere Seiten bleiben unverändert.
 
-Wenn jemand die Seite verifiziert, genehmigt oder zur Genehmigung einreicht, während Sie sie geöffnet haben, wechselt die Seite zurück in den Lesemodus.
+Wenn jemand die Seite verifiziert, genehmigt oder zur Genehmigung einreicht, während Sie sie geöffnet haben, wechselt die Seite zurück in den Anzeigemodus.
 
 ## Liste der verifizierten Seiten
 

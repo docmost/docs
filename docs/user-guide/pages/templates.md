@@ -58,7 +58,7 @@ To change a placeholder, click it, edit the instruction, and press `Enter`. To r
 
 In a page created from a template, click a placeholder and start typing. The instruction disappears and your text takes its place, with the formatting of the text around it. Pasting works the same way. In a table, `Tab` moves to the next cell and stops at its first placeholder.
 
-Placeholders show only while you edit a page or preview a template. They don't appear in read mode, on shared pages, or in search results. Copying, exporting, or printing a page leaves them out.
+Placeholders show only while you edit a page or preview a template. They don't appear in view mode, on shared pages, or in search results. Copying, exporting, or printing a page leaves them out.
 
 ## Variables
 

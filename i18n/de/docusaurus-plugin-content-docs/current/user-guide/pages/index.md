@@ -30,7 +30,7 @@ Sie können Seiten in der Seitenleiste auch per Drag-and-drop neu anordnen oder 
 
 Oben auf jeder Seite finden Sie:
 
-- **Bearbeiten / Lesen**-Umschalter – Wechseln Sie zwischen dem Bearbeitungs- und dem schreibgeschützten Modus.
+- **Bearbeiten / Anzeigen**-Menü – Wechseln Sie zwischen dem Bearbeitungs- und dem schreibgeschützten Modus.
 - **Teilen** – Verwalten Sie die Einstellungen für die öffentliche Freigabe der Seite (sofern auf Arbeitsbereichsebene aktiviert).
 - **Kommentare** – Öffnen Sie das Kommentarfeld, um Kommentare anzuzeigen, hinzuzufügen oder aufzulösen.
 - **Inhaltsverzeichnis** – Öffnen Sie die Seitenleiste mit dem Inhaltsverzeichnis, das automatisch aus den Überschriften generiert wird.
