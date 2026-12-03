@@ -146,6 +146,24 @@ Beide Integrationen verwenden diese Variablen, daher kann eine Entra-App beide b
 | `INTEGRATION_MICROSOFT_CLIENT_SECRET` | `<client-secret-value>` | Wert des geheimen Clientschlüssels der Microsoft-Entra-Anwendung. |
 | `INTEGRATION_MICROSOFT_TENANT_ID` | `<tenant-id>` | ID des Verzeichnisses für die Anmeldung. Für Azure DevOps das mit der Organisation verbundene Verzeichnis. Für eine Single-Tenant-App erforderlich. Ohne Angabe wird `organizations` verwendet. Eine Mandantendomäne ist ebenfalls zulässig. Microsoft 365 behält das bei der Installation gespeicherte Verzeichnis. |
 
+### Box
+
+Die [Box-Einrichtungsanleitung](/self-hosting/integrations/box) beschreibt die erforderliche Berechtigung und Callback-URL. Erfordert Docmost Enterprise.
+
+| Variable | Beispiel | Beschreibung |
+|----------|----------|--------------|
+| `INTEGRATION_BOX_CLIENT_ID` | `<client-id>` | Client-ID der Box-OAuth-App. |
+| `INTEGRATION_BOX_CLIENT_SECRET` | `<client-secret>` | Client-Secret der Box-OAuth-App. |
+
+### Dropbox
+
+Die [Dropbox-Einrichtungsanleitung](/self-hosting/integrations/dropbox) beschreibt die erforderlichen Berechtigungen und die Callback-URL. Erfordert Docmost Enterprise.
+
+| Variable | Beispiel | Beschreibung |
+|----------|----------|--------------|
+| `INTEGRATION_DROPBOX_CLIENT_ID` | `<app-key>` | App-Schlüssel von Dropbox. |
+| `INTEGRATION_DROPBOX_CLIENT_SECRET` | `<app-secret>` | App-Secret von Dropbox. |
+
 ## AI-Konfiguration
 
 | Variable                      | Beispiel                       | Beschreibung                                                                                                                                                            |

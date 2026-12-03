@@ -8,6 +8,8 @@ Sharing a Docmost page does not give readers access to the linked resource.
 
 <DocCardList />
 
+With Docmost Enterprise, you can also embed files from [Microsoft 365](/self-hosting/integrations/microsoft-365#add-files-to-a-page), [Box](/self-hosting/integrations/box#add-files-and-folders-to-a-page), and [Dropbox](/self-hosting/integrations/dropbox#add-files-and-folders-to-a-page). Box and Dropbox support folder lists, galleries, and search using each reader's own account.
+
 ## Install and connect
 
 First, follow the provider guide above to register its OAuth app and configure the Docmost server. Restart Docmost after changing the configuration. See the [environment variable reference](/self-hosting/environment-variables#integrations) for all integration settings.
