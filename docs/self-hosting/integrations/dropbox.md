@@ -55,6 +55,8 @@ Type `/dropbox` to open the picker. Browse folders or use the search field to fi
 
 Embedded files display a preview when supported. Multiple files share a block with arrows to move between them. Choose **Expand preview** for a larger view, or **Open in Dropbox** to open the file in Dropbox. Large files or unsupported formats can be opened in Dropbox.
 
+PDF previews start in **Fit to width** mode and scroll within the block or preview dialog. Use the zoom controls to change the size, choose **Fit to page** to see the whole page, and use the page arrows to move through the document.
+
 Embedded folders start in **List view**. Choose **Gallery view** to show tiles with thumbnails where available. Open subfolders to browse their contents, use the folder path to go back, and search within the current folder. Select a file to preview it and use **Load more** when more results are available.
 
 You can also paste a [supported link](#supported-links) into a paragraph and choose **Card**, **Mention**, or **Embed** in **Paste as**. While editing an embed, use **Block options** to convert it to a mention or remove it. Resize a file preview by dragging its edge or corner.

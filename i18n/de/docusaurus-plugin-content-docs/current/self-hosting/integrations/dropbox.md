@@ -55,6 +55,8 @@ Geben Sie `/dropbox` ein, um die Auswahl zu öffnen. Navigieren Sie durch Ordner
 
 Eingebettete Dateien zeigen eine Vorschau, sofern diese unterstützt wird. Mehrere Dateien teilen sich einen Block, zwischen den Dateien wechseln Sie mit Pfeilen. Wählen Sie **Vorschau vergrößern** für eine größere Ansicht oder **In Dropbox öffnen**, um die Datei in Dropbox zu öffnen. Große Dateien oder nicht unterstützte Formate können Sie in Dropbox öffnen.
 
+PDF-Vorschauen beginnen im Modus **An Breite anpassen** und lassen sich innerhalb des Blocks oder Vorschaudialogs scrollen. Ändern Sie die Größe mit den Zoom-Steuerelementen, wählen Sie **An Seite anpassen**, um die ganze Seite zu sehen, und wechseln Sie mit den Seitenpfeilen durch das Dokument.
+
 Eingebettete Ordner erscheinen zunächst in der **Listenansicht**. Wählen Sie **Galerieansicht**, um Kacheln mit Vorschaubildern anzuzeigen, sofern diese verfügbar sind. Öffnen Sie Unterordner, navigieren Sie über den Ordnerpfad zurück und suchen Sie innerhalb des aktuellen Ordners. Wählen Sie eine Datei aus, um ihre Vorschau zu öffnen, und **Mehr laden**, wenn weitere Ergebnisse verfügbar sind.
 
 Sie können auch einen [unterstützten Link](#supported-links) in einen Absatz einfügen und unter **Einfügen als** die Option **Karte**, **Erwähnung** oder **Einbetten** wählen. Beim Bearbeiten einer Einbettung können Sie diese über **Blockoptionen** in eine Erwähnung umwandeln oder entfernen. Ziehen Sie eine Kante oder Ecke einer Dateivorschau, um ihre Größe zu ändern.
