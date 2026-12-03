@@ -30,7 +30,7 @@ Browse and search Dropbox, embed files, and display folders as lists or gallerie
    | `files.content.read` | Display file previews and thumbnails |
    | `sharing.read` | Resolve shared links |
 
-4. Copy **App key** and **App secret** from **Settings**. For testing with other accounts, enable **Development users** > **Enable additional users**. See the [Dropbox console guide](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console).
+4. Copy **App key** and **App secret** from **Settings** > **Credentials**. For testing with other accounts, enable **Development users** > **Enable additional users**. See the [Dropbox console guide](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console).
 
 For a wider rollout, follow Dropbox's [production approval process](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console#status).
 

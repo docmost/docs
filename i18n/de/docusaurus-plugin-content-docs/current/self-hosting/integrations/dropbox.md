@@ -30,7 +30,7 @@ Durchsuchen Sie Dropbox, betten Sie Dateien ein und zeigen Sie Ordner als Listen
    | `files.content.read` | Dateivorschauen und Vorschaubilder anzeigen |
    | `sharing.read` | Freigabelinks auflösen |
 
-4. Kopieren Sie **App key** und **App secret** aus **Settings**. Aktivieren Sie für Tests mit anderen Konten **Development users** > **Enable additional users**. Siehe [Anleitung zur Dropbox-Konsole](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console).
+4. Kopieren Sie **App key** und **App secret** aus **Settings** > **Credentials**. Aktivieren Sie für Tests mit anderen Konten **Development users** > **Enable additional users**. Siehe [Anleitung zur Dropbox-Konsole](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console).
 
 Folgen Sie für einen breiteren Einsatz dem [Freigabeprozess für den Produktivbetrieb](https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console#status) von Dropbox.
 
