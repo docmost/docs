@@ -75,11 +75,12 @@ const config: Config = {
     // Replace with your project's social card
     //image: "",
     navbar: {
-      title: "Docmost",
-      //logo: {
-      //  alt: "Logo",
-      //  src: "img/logo.svg",
-      //},
+      logo: {
+        alt: "Docmost",
+        src: "img/docmost-logo-transparent-black.png",
+        srcDark: "img/docmost-logo-transparent-white.png",
+        href: "/",
+      },
       items: [
         {
           type: "docSidebar",
