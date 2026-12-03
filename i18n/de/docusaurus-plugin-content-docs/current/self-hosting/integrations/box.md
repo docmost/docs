@@ -47,6 +47,8 @@ Geben Sie `/box` ein, um die Auswahl zu öffnen. Navigieren Sie durch Ordner ode
 
 Eingebettete Dateien zeigen eine Vorschau. Mehrere Dateien teilen sich einen Block, zwischen den Dateien wechseln Sie mit Pfeilen. Wählen Sie **Vorschau vergrößern** für eine größere Ansicht oder **In Box öffnen**, um die Datei in Box zu öffnen. Ob eine Vorschau verfügbar ist, hängt von der Datei und Ihren Box-Berechtigungen ab.
 
+Box Notes (`.boxnote`) und Box Canvas (`.boxcanvas`) haben in dieser Integration keine Vorschau innerhalb der Seite. Sie zeigen **Vorschau nicht verfügbar** mit der Schaltfläche **In Box öffnen**.
+
 Eingebettete Ordner erscheinen zunächst in der **Listenansicht**. Wählen Sie **Galerieansicht**, um Kacheln mit Vorschaubildern anzuzeigen, sofern diese verfügbar sind. Öffnen Sie Unterordner, navigieren Sie über den Ordnerpfad zurück und suchen Sie innerhalb des aktuellen Ordners. Wählen Sie eine Datei aus, um ihre Vorschau zu öffnen, und **Mehr laden**, wenn weitere Ergebnisse verfügbar sind.
 
 Sie können auch einen [unterstützten Link](#supported-links) in einen Absatz einfügen und unter **Einfügen als** die Option **Karte**, **Erwähnung** oder **Einbetten** wählen. Beim Bearbeiten einer Einbettung können Sie diese über **Blockoptionen** in eine Erwähnung umwandeln oder entfernen. Ziehen Sie eine Kante oder Ecke einer Dateivorschau, um ihre Größe zu ändern.
