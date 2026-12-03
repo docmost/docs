@@ -62,6 +62,21 @@ Die Gruppe erscheint nun in der Mitgliederliste des Bereichs mit der zugewiesene
 5. Wählen Sie **Gruppenmitglied entfernen**.
 6. Bestätigen Sie die Aktion.
 
+### Zugriff einer Gruppe ansehen
+
+Arbeitsbereich-Eigentümer und -Administratoren können einsehen, auf welche Bereiche eine Gruppe zugreifen kann und wer zur Gruppe gehört. Dies ist in der Enterprise-Edition verfügbar.
+
+1. Gehen Sie zu **Einstellungen** > **Gruppen**.
+2. Klicken Sie neben der Gruppe auf das Menü **...** oder öffnen Sie die Gruppe und verwenden Sie das Menü **...** oben rechts.
+3. Wählen Sie **Zugriff anzeigen**.
+
+Der Dialog hat zwei Tabs:
+
+- **Bereiche**: Die Bereiche, auf die die Gruppe zugreifen kann, mit der Rolle der Gruppe in jedem Bereich (**Voller Zugriff**, **Kann bearbeiten** oder **Kann anzeigen**).
+- **Mitglieder**: Die Personen in der Gruppe.
+
+Bereiche werden auch aufgelistet, wenn Sie selbst nicht Mitglied darin sind. Einschränkungen auf Seitenebene werden nicht angezeigt. Der Dialog ist schreibgeschützt.
+
 ### Eine Gruppe bearbeiten
 
 1. Gehen Sie zu **Einstellungen > Gruppen**.

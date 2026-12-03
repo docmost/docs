@@ -27,6 +27,21 @@ Jeder Bereich innerhalb des Arbeitsbereichs kann seine eigenen Berechtigungen de
 - **Bearbeiten**: Kann Inhalte innerhalb des Bereichs ändern, aber keine Mitglieder verwalten.
 - **Ansehen**: Lesezugriff auf die Inhalte des Bereichs.
 
+### Zugriff eines Mitglieds ansehen
+
+Arbeitsbereich-Eigentümer und -Administratoren können einsehen, auf welche Bereiche ein Mitglied Zugriff hat und welchen Gruppen es angehört. Dies ist in der Enterprise-Edition verfügbar.
+
+1. Gehen Sie zu **Einstellungen** > **Mitglieder**.
+2. Klicken Sie neben dem Mitglied auf das Menü **...**.
+3. Wählen Sie **Zugriff anzeigen**.
+
+Der Dialog hat zwei Tabs, jeweils mit einem Suchfeld:
+
+- **Bereiche**: Alle Bereiche, auf die das Mitglied zugreifen kann, mit seiner Rolle darin (**Voller Zugriff**, **Kann bearbeiten** oder **Kann anzeigen**). Es wird angezeigt, ob das Mitglied direkt im Bereich ist oder über welche Gruppen. Archivierte Bereiche tragen das Label **Archiviert**.
+- **Gruppen**: Die Gruppen, denen das Mitglied angehört, mit der Anzahl der Bereiche, die jede Gruppe gewährt, und der Anzahl ihrer Mitglieder.
+
+Bereiche werden auch aufgelistet, wenn Sie selbst nicht Mitglied darin sind. Einschränkungen auf Seitenebene werden nicht angezeigt. Der Dialog ist schreibgeschützt.
+
 ### Integrationen {#integrations}
 
 Arbeitsbereich-Administratoren installieren und deinstallieren Anbieter unter **Einstellungen** > **Integrationen**. Jedes Mitglied verbindet sein eigenes Konto unter **Einstellungen** > **Konto** > **Verbindungen**, um Link-Vorschauen zu sehen. Einrichtung und unterstützte Anbieter finden Sie unter [Integrationen](/self-hosting/integrations).
