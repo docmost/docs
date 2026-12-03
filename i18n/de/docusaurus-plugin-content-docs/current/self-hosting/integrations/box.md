@@ -10,7 +10,15 @@ Durchsuchen Sie Box, betten Sie Dateien ein und zeigen Sie Ordner als Listen ode
 
 ## Einrichtung {#set-up}
 
-Verwenden Sie zum Registrieren der App ein Box-Enterprise-Konto mit Zugriff auf die Developer Console oder erstellen Sie ein eigenes [Box-Developer-Konto](https://account.box.com/signup/developer). Ein reguläres Box-Individual-Konto ist nicht dasselbe wie ein Developer-Konto.
+Verwenden Sie zum Registrieren der App ein Box-Enterprise-Konto mit Zugriff auf die Developer Console. Für Tests empfehlen wir, ein eigenes [Box-Developer-Konto](https://account.box.com/signup/developer) zu erstellen.
+
+:::tip Developer-Konto für Tests erstellen
+
+Ein reguläres Box-Individual-Konto ist nicht dasselbe wie ein Developer-Konto. Verwenden Sie den Registrierungslink oben. Falls Sie bereits ein Box-Konto haben, öffnen Sie den Link in einem privaten Fenster oder Inkognitofenster und verwenden Sie eine E-Mail-Adresse, die noch nicht bei Box registriert ist. Siehe [Box-Hinweise zu den Kontotypen](https://community.box.com/sdks-and-tools-7/box-developers-page-can-t-save-any-configuration-35195?postid=86873).
+
+Das Developer-Konto dient zum Registrieren Ihrer OAuth-Test-App. Jedes Docmost-Mitglied verbindet weiterhin sein eigenes Box-Konto.
+
+:::
 
 ### App registrieren {#register-the-app}
 
@@ -83,7 +91,7 @@ Box-Subdomains von Organisationen werden ebenfalls unterstützt. Ein Freigabelin
 
 | Problem | Lösung |
 |---------|--------|
-| Box kann die App-Konfiguration nicht speichern und meldet **Unexpected error** | Prüfen Sie, ob Sie mit einem Box-Developer-Konto oder einem Enterprise-Konto mit Zugriff auf die Developer Console angemeldet sind. Falls das Speichern weiterhin fehlschlägt, wenden Sie sich mit der App-ID und den Details der fehlgeschlagenen Anfrage an den Box-Support. |
+| Box zeigt **Some changes on the Configuration Page could not be saved** oder meldet **Unexpected error** | Prüfen Sie die Kontoanforderungen unter [Einrichtung](#set-up). Ein reguläres Individual-Konto hat möglicherweise keinen Entwicklerzugriff. Falls das Speichern weiterhin fehlschlägt, wenden Sie sich mit der App-ID und den Details der fehlgeschlagenen Anfrage an den Box-Support. |
 | Box fehlt unter **Verbindungen** | Ein Arbeitsbereich-Administrator muss [Box installieren](/self-hosting/integrations#install-and-connect). Prüfen Sie, ob der Arbeitsbereich eine Enterprise-Lizenz hat. |
 | Bei der Installation fehlt eine Umgebungsvariable | Setzen Sie beide Box-Zugangsdaten und starten Sie Docmost neu. Verwenden Sie Client-ID und Client-Secret der App. |
 | OAuth schlägt fehl oder die Weiterleitungs-URI wird abgelehnt | Prüfen Sie App-Typ, Zugangsdaten, die Berechtigung `root_readonly` und die Callback-URL anhand von `APP_URL`. |

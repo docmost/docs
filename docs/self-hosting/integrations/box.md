@@ -10,7 +10,15 @@ Browse and search Box, embed files, and display folders as lists or galleries in
 
 ## Set up
 
-To register the app, use a Box enterprise account with Developer Console access or sign up for a dedicated [Box Developer account](https://account.box.com/signup/developer). A regular Box Individual account is not the same as a Developer account.
+To register the app, use a Box enterprise account with Developer Console access. For testing, we recommend signing up for a dedicated [Box Developer account](https://account.box.com/signup/developer).
+
+:::tip Developer account signup for testing
+
+A regular Box Individual account is not the same as a Developer account. Use the developer signup link above. If you already have a Box account, open the link in a private/incognito window and use an email address that is not already registered with Box. See [Box's account guidance](https://community.box.com/sdks-and-tools-7/box-developers-page-can-t-save-any-configuration-35195?postid=86873).
+
+The developer account is for registering your test OAuth app. Each Docmost member still connects their own Box account.
+
+:::
 
 ### Register the app
 
@@ -83,7 +91,7 @@ Box organization subdomains are also supported. A shared link does not replace t
 
 | Problem | Solution |
 |---------|----------|
-| Box cannot save the app configuration and returns **Unexpected error** | Check that you are signed in with a Box Developer account or an enterprise account with Developer Console access. If saving still fails, contact Box Support with the app ID and failed request details. |
+| Box shows **Some changes on the Configuration Page could not be saved** or returns **Unexpected error** | Check the account requirements under [Set up](#set-up). A regular Individual account may lack developer access. If saving still fails, contact Box Support with the app ID and failed request details. |
 | Box is missing from **Connections** | A workspace administrator must [install Box](/self-hosting/integrations#install-and-connect). Check that the workspace has an Enterprise license. |
 | Installation reports a missing environment variable | Set both Box credentials and restart Docmost. Use the app's client ID and secret. |
 | OAuth fails or the redirect URI is rejected | Check the app type, credentials, `root_readonly` scope, and callback URL against `APP_URL`. |
