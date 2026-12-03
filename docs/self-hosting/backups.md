@@ -49,9 +49,11 @@ docker compose exec -T db pg_dump -U <database_user> -d <database_name> -Fc > "$
 If you use the local storage driver, back up the uploads volume:
 
 ```shell
-docker compose run --rm --no-deps -T --user root --entrypoint tar docmost \
-  -czf - -C /app/data/storage . > "$backup_dir/docmost-storage.tar.gz"
+docker compose cp docmost:/app/data/storage/. - > "$backup_dir/docmost-storage.tar"
+test -s "$backup_dir/docmost-storage.tar"
 ```
+
+`test -s` exits with an error if the archive is empty, which means the copy failed.
 
 Copy your Compose file:
 
@@ -116,9 +118,13 @@ docker compose exec -T db pg_restore -U <database_user> -d <database_name> \
 If you use the local storage driver, restore the uploads volume:
 
 ```shell
-docker compose run --rm --no-deps -T --user root --entrypoint tar docmost \
-  -xzf - -C /app/data/storage < "$backup_dir/docmost-storage.tar.gz"
+docker compose create docmost
+docker compose cp --archive - docmost:/app/data/storage < "$backup_dir/docmost-storage.tar"
 ```
+
+`docker compose create` prepares the container without starting Docmost, which a new server needs before files can be copied in.
+
+Backups made with the previous version of this guide are named `docmost-storage.tar.gz`. Restore them with the same `docker compose cp` command, using that file name.
 
 Once the database and files are restored, start Docmost:
 
