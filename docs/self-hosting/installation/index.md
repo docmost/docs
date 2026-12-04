@@ -12,6 +12,12 @@ Docker is the recommended mode of installation. If you are a developer, you may 
 Unlock paid features such as Bases, SSO, AI, Audit logs, and SCIM provisioning. Start an enterprise trial at [customers.docmost.com](https://customers.docmost.com/) to generate a license key.
 :::
 
+## Community one-click deployment
+
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/docmost)
+
+This community template runs Docmost with PostgreSQL, Redis, and private HTTPS.
+
 ## Prerequisites
 
 Before you begin, make sure you have Docker installed on your server. See the [official Docker installation guide](https://docs.docker.com/engine/install/) based on your OS.
