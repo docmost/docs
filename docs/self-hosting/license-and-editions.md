@@ -77,7 +77,7 @@ If more people try to join than there are free seats, whoever joins first gets t
 
 To free a seat, deactivate a member. To add more people, buy a Business license.
 
-If more members are active than your Starter license allows, paid features become unavailable until you deactivate members. Admins see a warning at the top of the app, and the **License & Edition** page marks the seat count as over the limit.
+If more members are active than your Starter license allows, paid features become read-only until you deactivate members or activate a Business license. Admins see a warning at the top of the app, and the **License & Edition** page marks the seat count as over the limit.
 
 Starter license keys require Docmost v0.98.1 or later.
 
@@ -93,9 +93,9 @@ The new key replaces the previous one and the updated license details are displa
 
 ## License Expiry
 
-When a license expires:
+When a license expires, paid features keep working for a grace period. After that:
 
-- Paid features become unavailable.
+- Paid features become read-only.
 - All user accounts and content remain intact.
 - The workspace reverts to the open source edition.
 - You can continue using Docmost with the open source feature set.

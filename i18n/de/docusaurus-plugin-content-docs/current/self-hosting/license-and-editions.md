@@ -79,7 +79,7 @@ Wollen mehr Personen beitreten, als Plätze frei sind, bekommen diejenigen einen
 
 Um einen Platz freizugeben, deaktivieren Sie ein Mitglied. Um weitere Personen hinzuzufügen, kaufen Sie eine Business-Lizenz.
 
-Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen unzugänglich, bis Sie Mitglieder deaktivieren. Administratoren sehen oben in der App eine Warnung, und auf der Seite **Lizenz & Edition** ist die Anzahl der Plätze als überschritten markiert.
+Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen schreibgeschützt, bis Sie Mitglieder deaktivieren oder eine Business-Lizenz aktivieren. Administratoren sehen oben in der App eine Warnung, und auf der Seite **Lizenz & Edition** ist die Anzahl der Plätze als überschritten markiert.
 
 Starter-Lizenzschlüssel erfordern Docmost v0.98.1 oder neuer.
 
@@ -95,9 +95,9 @@ Der neue Schlüssel ersetzt den vorherigen, und die aktualisierten Lizenzdetails
 
 ## Lizenzablauf
 
-Wenn eine Lizenz abläuft:
+Wenn eine Lizenz abläuft, bleiben die kostenpflichtigen Funktionen während einer Kulanzfrist verfügbar. Danach:
 
-- Werden kostenpflichtige Funktionen unzugänglich.
+- Werden kostenpflichtige Funktionen schreibgeschützt.
 - Bleiben alle Benutzerkonten und Inhalte erhalten.
 - Kehrt der Arbeitsbereich zur Open-Source-Edition zurück.
 - Können Sie Docmost weiterhin mit dem Funktionsumfang der Open-Source-Edition nutzen.
