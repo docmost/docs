@@ -36,7 +36,7 @@ You can generate a free trial license key at [https://customers.docmost.com](htt
 
 ## Activating a License
 
-To activate a license or upgrade to another edition:
+To activate a license or switch to another edition:
 
 1. Go to **Settings** > **License & Edition**.
 2. Click the **Add license** button.
