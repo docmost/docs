@@ -52,6 +52,13 @@ Wählen Sie **Filter > Erstellt von**, um Seiten zu finden, die eine Person erst
 
 Wählen Sie **Filter > Beschriftungen** und dann eine oder mehrere Beschriftungen. Die Ergebnisse enthalten Seiten mit mindestens einer der ausgewählten Beschriftungen. Unter [Seitenbeschriftungen](/user-guide/pages/labels#find-pages-by-label) erfahren Sie, wie Sie Beschriftungen zu einer Seite hinzufügen oder davon entfernen.
 
+### Nur verifizierte {#verified-only}
+
+Wählen Sie **Filter > Nur verifizierte**, um nur Seiten mit dem Status **Verifiziert**, **Prüfung erforderlich** oder **Genehmigt** anzuzeigen. Entwürfe, Seiten in Genehmigung, veraltete Seiten, abgelaufene Verifizierungen und Seiten mit unverifizierten Änderungen werden ausgeblendet. Ohne Suchbegriff zeigt der Filter die zuletzt aktualisierten verifizierten Seiten, auf die Sie Zugriff haben. Bei der Suche nach Anhängen ist der Filter nicht verfügbar.
+
+Seiten mit einem dieser Status zeigen in den Suchergebnissen ein Verifizierungssymbol vor ihrem Titel, auch wenn der Filter nicht aktiv ist.
+
+Nur verifizierte gehört zur [Seitenverifizierung](/user-guide/pages/verification), für die eine aktive Enterprise-Lizenz erforderlich ist.
 ### Archivierte Bereiche {#archived-spaces}
 
 Die Suche lässt Seiten in [archivierten Bereichen](/user-guide/spaces#archiving-a-space) aus. Um sie einzubeziehen, wählen Sie **Filter** und aktivieren Sie **Archivierte einschließen**. Ergebnisse aus archivierten Bereichen sind mit **Archiviert** gekennzeichnet. Archivierte Bereiche werden nie für AI Answers verwendet.

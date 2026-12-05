@@ -115,13 +115,23 @@ Persönliche Bereiche können nicht archiviert werden.
 
 ### Einen Bereich löschen
 
-So löschen Sie einen Bereich dauerhaft:
+Wenn Sie einen Bereich löschen, wird er in den Papierkorb verschoben. Seine Mitglieder verlieren sofort den Zugriff.
+
+So löschen Sie einen Bereich:
 
 1. Öffnen Sie die **Einstellungen** des Bereichs.
 2. Wechseln Sie zum Tab **Einstellungen**.
 3. Klicken Sie auf die Schaltfläche **Löschen**.
-4. Im Bestätigungsdialog:
-   - Geben Sie zur Bestätigung den Bereichsnamen ein.
-   - Klicken Sie auf **Bestätigen**.
+4. Klicken Sie im Bestätigungsdialog auf **In den Papierkorb verschieben**.
 
-> ⚠️ Diese Aktion ist unwiderruflich. Der Bereich und sein gesamter Inhalt werden dauerhaft gelöscht.
+Eigentümer und Administratoren des Arbeitsbereichs finden gelöschte Bereiche unter **Einstellungen** > **Bereiche**. Wählen Sie im Filter neben dem Suchfeld **Papierkorb**.
+
+Um einen Bereich wiederherzustellen, öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs und klicken Sie auf **Wiederherstellen**. Der Bereich kommt genau so zurück, wie er war, mit seinen Mitgliedern, Berechtigungen, Freigabelinks, seinem Veröffentlichungsstatus und seinen Einstellungen.
+
+Um einen Bereich dauerhaft zu löschen, öffnen Sie im Papierkorb das Aktionsmenü in der Zeile des Bereichs, klicken Sie auf **Endgültig löschen** und geben Sie zur Bestätigung den Bereichsnamen ein.
+
+> ⚠️ Beim dauerhaften Löschen eines Bereichs werden alle seine Seiten, Kommentare und Anhänge entfernt. Das lässt sich nicht rückgängig machen.
+
+Bereiche, die im Papierkorb bleiben, werden nach der **Aufbewahrungsdauer des Papierkorbs** des Arbeitsbereichs dauerhaft gelöscht. Standardmäßig sind das 30 Tage. In der Enterprise-Edition können Sie die Frist unter **Einstellungen** > [**Security & SSO**](/user-guide/security#trash-retention) ändern.
+
+Ein Bereich im Papierkorb behält seinen URL-Slug, bis er dauerhaft gelöscht wird. Sie können diesen Slug in der Zwischenzeit nicht für einen neuen Bereich verwenden. Solange Ihr persönlicher Bereich im Papierkorb liegt, können Sie keinen neuen persönlichen Bereich erstellen.

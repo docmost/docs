@@ -20,7 +20,7 @@ Der Backend-Server wird mit dem [Nest.js](https://nestjs.com/)-Framework erstell
 
 ### Voraussetzungen
 Um Docmost auszuführen, benötigen Sie Folgendes:
-- **Node.js**: >= 22
+- **Node.js**: >= 24
 - **Postgres**: >= 16
 - **Redis/Valkey** >=7
 

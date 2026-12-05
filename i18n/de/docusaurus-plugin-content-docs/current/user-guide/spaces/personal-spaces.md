@@ -25,7 +25,7 @@ Jedes Mitglied kann einen persönlichen Bereich haben. Er wird zu Ihren Favorite
 
 ## Wer ihn sehen kann {#who-can-see-it}
 
-Nach dem Erstellen sind Sie das einzige Mitglied, mit **Vollzugriff**. Eigentümer und Administratoren des Arbeitsbereichs können Ihren persönlichen Bereich und seine Seiten nicht sehen.
+Nach dem Erstellen sind Sie das einzige Mitglied, mit **Vollzugriff**. Eigentümer und Administratoren des Arbeitsbereichs können Ihren persönlichen Bereich und seine Seiten nicht sehen. Wenn Sie Ihren persönlichen Bereich löschen, sehen Eigentümer und Administratoren des Arbeitsbereichs seinen Namen im Papierkorb.
 
 Um ihn zu teilen, fügen Sie unter **Bereichseinstellungen** > **Mitglieder** Personen oder Gruppen hinzu, wie bei jedem anderen [Bereich](/user-guide/spaces).
 

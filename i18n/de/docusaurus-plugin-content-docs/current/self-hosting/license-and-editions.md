@@ -103,3 +103,16 @@ Wenn eine Lizenz abläuft:
 - Können Sie Docmost weiterhin mit dem Funktionsumfang der Open-Source-Edition nutzen.
 
 Um die kostenpflichtigen Funktionen wiederherzustellen, verlängern Sie Ihre Lizenz und wenden Sie den neuen Schlüssel über **Lizenz aktualisieren** an.
+
+### Erinnerungen zum Ablauf
+
+Eigentümer und Administratoren des Arbeitsbereichs sehen vor Ablauf der Lizenz oben in Docmost eine Erinnerung. Mitglieder sehen sie nicht.
+
+- Bezahlte Lizenzen: 45, 30 und 7 Tage vor Ablauf.
+- Testversionen: 14, 7 und 3 Tage vor Ende der Testphase.
+
+Die früheren Erinnerungen können Sie schließen, sie erscheinen aber zum nächsten Termin erneut. Die letzte Erinnerung lässt sich nicht schließen.
+
+Nach dem Ablaufdatum folgt eine Kulanzfrist, in der die kostenpflichtigen Funktionen weiterhin verfügbar sind: 30 Tage bei bezahlten Lizenzen und 10 Tage bei Testversionen. In dieser Zeit zeigt die Erinnerung das Datum, an dem die kostenpflichtigen Funktionen schreibgeschützt werden.
+
+Die Erinnerung bleibt, bis Sie einen neuen Lizenzschlüssel über **Lizenz aktualisieren** eingeben oder den abgelaufenen Schlüssel über **Lizenz entfernen** löschen, um mit der Open-Source-Edition weiterzuarbeiten.

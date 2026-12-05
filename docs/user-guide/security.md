@@ -25,7 +25,7 @@ Turn on **Disable export** to stop everyone, admins included, from exporting or 
 
 ## Trash retention
 
-Docmost permanently deletes pages that have been in the trash longer than the **Trash retention** period, along with their subpages and attachments. The default is 30 days.
+Docmost permanently deletes pages and spaces that have been in the trash longer than the **Trash retention** period, along with their subpages and attachments. The default is 30 days.
 
 To change it, enter a number, choose **days**, **months** or **years**, and click **Save**. This setting needs the Enterprise edition.
 

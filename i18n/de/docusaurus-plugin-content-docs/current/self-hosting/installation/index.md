@@ -157,6 +157,8 @@ Wenn Sie auf Probleme stoßen, können Sie gerne eine Diskussion im [GitHub-Repo
 
 ## Aktualisierung
 
+Wir empfehlen, [Ihre Datenbank zu sichern](/self-hosting/backups), bevor Sie auf eine neue Version aktualisieren.
+
 Führen Sie die folgenden Befehle im Verzeichnis aus, das `docker-compose.yml` enthält.
 
 ### Mit latest {#using-latest}

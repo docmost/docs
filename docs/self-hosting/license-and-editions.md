@@ -101,3 +101,16 @@ When a license expires:
 - You can continue using Docmost with the open source feature set.
 
 To restore paid features, renew your license and apply the new key via **Update license**.
+
+### Expiry reminders
+
+Workspace owners and admins see a reminder at the top of Docmost before the license expires. Members don't see it.
+
+- Paid licenses: 45, 30 and 7 days before expiry.
+- Trials: 14, 7 and 3 days before the trial ends.
+
+You can dismiss the earlier reminders, but each one comes back at the next date. The last one can't be dismissed.
+
+Paid features keep working for a grace period after expiry: 30 days for paid licenses, 10 days for trials. During this time the reminder shows the date paid features become read-only.
+
+The reminder stays until you apply a new license key with **Update license**, or remove the expired key with **Remove license** to continue on the open source edition.
