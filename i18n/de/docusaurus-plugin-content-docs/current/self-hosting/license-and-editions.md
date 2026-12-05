@@ -8,7 +8,7 @@ slug: /editions
 Docmost ist für Self-Hosting-Bereitstellungen in vier Editionen verfügbar: **Open Source**, **Starter**, **Business** und **Enterprise**.
 Alle ermöglichen Self-Hosting und On-Premises-Bereitstellung.
 
-Starter ist eine kostenlose Lizenz für kleine Teams. Business und Enterprise sind kommerziell lizenzierte Editionen, die auf der Open-Source-Edition aufbauen und zusätzliche Funktionen bieten.
+Starter, Business und Enterprise sind kommerziell lizenzierte Editionen, die auf der Open-Source-Edition aufbauen und zusätzliche Funktionen bieten. Starter richtet sich an kleine Teams mit bis zu 5 Mitgliedern.
 
 ## Editionen
 
@@ -18,7 +18,7 @@ Die Open-Source-Edition ist kostenlos nutzbar und umfasst alle grundlegenden Dok
 
 ### Starter
 
-Die Starter Edition ist eine kostenlose Lizenz mit allen Funktionen der Business Edition für Teams mit bis zu 5 Mitgliedern.
+Die Starter Edition enthält alle Funktionen der Business Edition für Teams mit bis zu 5 Mitgliedern. Siehe [Preise](https://docmost.com/pricing). Eine Starter-Lizenz können Sie im [Kundenportal](https://customers.docmost.com) kaufen.
 
 ### Business
 
@@ -77,11 +77,11 @@ Wenn alle 5 Plätze belegt sind:
 
 Wollen mehr Personen beitreten, als Plätze frei sind, bekommen diejenigen einen Platz, die zuerst beitreten.
 
-Um einen Platz freizugeben, deaktivieren Sie ein Mitglied. Um weitere Personen hinzuzufügen, wechseln Sie zu Business.
+Um einen Platz freizugeben, deaktivieren Sie ein Mitglied. Um weitere Personen hinzuzufügen, kaufen Sie eine Business-Lizenz.
 
 Sind mehr Mitglieder aktiv, als Ihre Starter-Lizenz erlaubt, werden die kostenpflichtigen Funktionen unzugänglich, bis Sie Mitglieder deaktivieren. Administratoren sehen oben in der App eine Warnung, und auf der Seite **Lizenz & Edition** ist die Anzahl der Plätze als überschritten markiert.
 
-Starter-Lizenzschlüssel erfordern Docmost v0.99.0 oder neuer.
+Starter-Lizenzschlüssel erfordern Docmost v0.98.1 oder neuer.
 
 ## Lizenzschlüssel und Verlängerung
 
