@@ -62,6 +62,21 @@ The group will now appear in the Space members list with the assigned permission
 5. Select **Remove Group Member**.
 6. Confirm the action.
 
+### Viewing a Group's Access
+
+Workspace owners and admins can see which spaces a group can reach and who is in it. This is available in the Enterprise edition.
+
+1. Go to **Settings** > **Groups**.
+2. Click the **...** menu next to the group, or open the group and use the **...** menu in the top right.
+3. Select **View access**.
+
+The dialog has two tabs:
+
+- **Spaces**: The spaces the group can access, with the group's role in each (**Full access**, **Can edit** or **Can view**).
+- **Members**: The people in the group.
+
+Spaces are listed even if you are not a member of them yourself. Page-level restrictions are not shown. The dialog is read-only.
+
 ### Editing a Group
 
 1. Go to **Settings > Groups**.
