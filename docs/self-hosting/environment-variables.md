@@ -184,6 +184,18 @@ Most SAML configuration is done from the **Settings → Security & SSO** page in
 |----------------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `SAML_DISABLE_REQUESTED_AUTHN_CONTEXT` | `false` | When `true`, Docmost omits the `RequestedAuthnContext` element (which requests `PasswordProtectedTransport`) from the SAML AuthnRequest. This lets identity providers such as AD FS use their default authentication method, for example Windows Integrated Authentication for intranet clients. Instance-wide; applies to all SAML providers. Defaults to `false`. |
 
+## PDF export
+
+PDF exports through the API are rendered by a Gotenberg server.
+
+| Variable         | Example                 | Description                          |
+|------------------|-------------------------|--------------------------------------|
+| `GOTENBERG_URL`  | `http://gotenberg:3000` | The address of your Gotenberg server. |
+
+Run Gotenberg 8.32 or later with `CHROMIUM_DENY_PRIVATE_IPS=true`. This stops the renderer from reaching private addresses.
+
+If Docmost itself is on a private address, also set `CHROMIUM_ALLOW_LIST` on Gotenberg to a pattern that matches only your Docmost address, for example `^https?://docmost(:[0-9]+)?(/|$)`. Put your own Docmost host name in place of `docmost`. URLs that match this pattern skip the private address check.
+
 ## Security
 
 ### Iframe embedding
