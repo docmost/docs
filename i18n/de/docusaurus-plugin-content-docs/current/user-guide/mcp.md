@@ -19,12 +19,22 @@ MCP ist eine kommerzielle Funktion. Eine aktive Business- oder Enterprise-Lizenz
 
 MCP muss von einem Arbeitsbereich-Administrator aktiviert werden, bevor es verwendet werden kann.
 
-1. Gehen Sie zu **Einstellungen** > **AI settings**.
+1. Gehen Sie zu **Einstellungen** > **KI-Einstellungen**.
 2. Klicken Sie auf den Tab **MCP**.
 3. Schalten Sie den MCP-Schalter ein.
-4. Die **MCP Server URL** wird angezeigt. Sie hat das folgende Format: `https://YOUR_DOCMOST_URL.com/mcp`.
+4. Die **MCP-Server-URL** wird angezeigt. Sie hat das Format `https://YOUR_DOCMOST_URL.com/mcp`.
 
 Nach der Aktivierung kann jedes Arbeitsbereich-Mitglied seine AI-Tools mit dem MCP-Server verbinden.
+
+## MCP-Tools auswählen (Admin)
+
+Als Administrator können Sie Tools für den gesamten Arbeitsbereich aktivieren oder deaktivieren. Änderungen gelten für alle neuen und bestehenden MCP-Verbindungen. Bei selbst gehosteten Instanzen benötigen Sie die Enterprise-Edition, um die Auswahl zu ändern.
+
+1. Gehen Sie zu **Einstellungen** > **KI-Einstellungen** > **MCP** und stellen Sie sicher, dass MCP aktiviert ist.
+2. Klappen Sie unter **Tools** eine Gruppe auf, um einzelne Tools zu aktivieren oder zu deaktivieren. Das Kontrollkästchen neben dem Gruppennamen gilt für die ganze Gruppe, das oberste Kontrollkästchen für alle Tools.
+3. Klicken Sie auf **Speichern** und dann auf **Bestätigen**.
+
+Sobald Sie eine eigene Auswahl gespeichert haben, bleiben neu hinzukommende Tools deaktiviert, bis ein Administrator sie für den Arbeitsbereich aktiviert.
 
 ## Verbindung über OAuth
 
@@ -34,10 +44,10 @@ Auf dem Autorisierungsbildschirm legen Sie fest, was die Anwendung darf:
 
 | Berechtigung | Bedeutung |
 |------|-------------|
-| **Read** | Inhalte ansehen, ohne Änderungen vorzunehmen |
-| **Write** | Inhalte erstellen und ändern |
+| **Lesen** | Inhalte ansehen, ohne Änderungen vorzunehmen |
+| **Schreiben** | Inhalte erstellen und ändern |
 
-Beide sind standardmäßig ausgewählt. Wenn Sie **Write** abwählen, wird die Anwendung im Nur-Lese-Modus verbunden und sieht nur die lesenden Tools.
+Die angeforderten Berechtigungen sind standardmäßig ausgewählt. Wenn Sie **Schreiben** abwählen, kann die Anwendung nur die im Arbeitsbereich aktivierten Tools zum Lesen verwenden.
 
 Eine Anwendung kann nie mehr tun als Ihr eigenes Konto. Sie handelt in Ihrem Namen, sodass Bereichs- und Seitenberechtigungen weiterhin gelten.
 
@@ -80,7 +90,7 @@ Tragen Sie die MCP-Server-URL in die MCP-Konfiguration des Clients ein. Jeder Cl
 
 ## Autorisierte Anwendungen verwalten
 
-Von Ihnen autorisierte Anwendungen erscheinen unter **Einstellungen** > **API keys** > **Authorized apps**, zusammen mit den erteilten Berechtigungen, dem Zeitpunkt der Autorisierung und der letzten Verwendung.
+Von Ihnen autorisierte Anwendungen erscheinen unter **Einstellungen** > **API-Schlüssel** > **Autorisierte Apps**, zusammen mit den erteilten Berechtigungen, dem Zeitpunkt der Autorisierung und der letzten Verwendung.
 
 Klicken Sie auf das Löschsymbol, um den Zugriff zu entziehen. Die Anwendung verliert den Zugriff sofort und muss erneut autorisiert werden, um sich wieder zu verbinden.
 
@@ -90,20 +100,22 @@ Die Verbindung bleibt bestehen, solange die Anwendung ihren Zugriff weiter nutzt
 
 Administratoren können festlegen, dass sich jeder MCP-Client über OAuth verbinden muss.
 
-1. Gehen Sie zu **Einstellungen** > **AI settings** > **MCP**.
-2. Aktivieren Sie **Enforce OAuth**.
+1. Gehen Sie zu **Einstellungen** > **KI-Einstellungen** > **MCP**.
+2. Aktivieren Sie **OAuth erzwingen**.
 
 Ist diese Option aktiv, weist der MCP-Server API-Schlüssel ab. Clients, die OAuth unterstützen, werden stattdessen durch den Anmeldevorgang geführt; Clients, die mit einem API-Schlüssel konfiguriert sind, funktionieren erst wieder, nachdem sie neu verbunden wurden.
 
 ## Verbindung über einen API-Schlüssel
 
-Für Clients, die kein OAuth unterstützen, können Sie sich mit einem persönlichen API-Schlüssel authentifizieren. Diese Möglichkeit steht nicht zur Verfügung, wenn **Enforce OAuth** aktiviert ist.
+Für Clients, die kein OAuth unterstützen, können Sie sich mit einem persönlichen API-Schlüssel authentifizieren. Diese Möglichkeit steht nicht zur Verfügung, wenn **OAuth erzwingen** aktiviert ist.
 
-1. Gehen Sie zu **Einstellungen** > **API keys**.
-2. Klicken Sie auf **Create API Key**.
-3. Kopieren Sie den Schlüssel und bewahren Sie ihn sicher auf. Er kann nicht erneut angezeigt werden.
+1. Gehen Sie zu **Einstellungen** > **API-Schlüssel**.
+2. Klicken Sie auf **API-Schlüssel erstellen** und geben Sie einen Namen ein.
+3. Wählen Sie unter **Berechtigungen** die Option **Schreibgeschützt**, wenn der Client nur Tools zum Lesen verwenden soll. Mit **Lesen und schreiben** erlauben Sie auch Änderungen.
+4. Legen Sie fest, wann der Schlüssel abläuft, und klicken Sie auf **Erstellen**.
+5. Kopieren Sie den Schlüssel und bewahren Sie ihn sicher auf. Er kann nicht erneut angezeigt werden.
 
-Der Schlüssel wird als Bearer-Token im Authorization-Header übergeben. Anders als bei OAuth ist ein API-Schlüssel nicht auf Lese- oder Schreibrechte beschränkt; er kann alles tun, was Ihr Konto über die API tun kann.
+Der Client sendet den Schlüssel als Bearer-Token im Authorization-Header.
 
 ### Claude Desktop
 
@@ -163,7 +175,7 @@ Fügen Sie Folgendes zu Ihrer Cursor-MCP-Konfiguration (`.cursor/mcp.json`) hinz
 
 ## Unterstützte Tools
 
-Der MCP-Server stellt die folgenden Tools bereit:
+Ihr Client kann ein Tool nur sehen und verwenden, wenn es [für Ihren Arbeitsbereich aktiviert ist](#mcp-tools-auswählen-admin) und Ihre OAuth-Anwendung oder Ihr API-Schlüssel die erforderliche Berechtigung hat.
 
 ### Seiten
 
@@ -212,8 +224,8 @@ Der MCP-Server stellt die folgenden Tools bereit:
 | **list_workspace_members** | Mitglieder des Arbeitsbereichs auflisten |
 | **get_current_user** | Details des authentifizierten Benutzers abrufen |
 
-Anwendungen, die nur mit Leseberechtigung autorisiert wurden, sehen ausschließlich die lesenden Tools. API-Schlüssel haben Zugriff auf alle Tools.
-
 ## Berechtigungen
 
-MCP berücksichtigt dieselben Berechtigungen wie die Docmost-Webanwendung. Der verbundene Benutzer kann nur auf Bereiche und Seiten zugreifen, die er anzeigen oder bearbeiten darf. Aktionen wie das Erstellen oder Aktualisieren von Seiten erfordern die entsprechenden Schreibberechtigungen.
+Ihre Berechtigungen für Bereiche und Seiten gelten weiterhin. Eine Seite, die Sie nur ansehen dürfen, kann auch ein Client mit Schreibzugriff nicht bearbeiten.
+
+Das Deaktivieren eines Tools wirkt sich nur auf MCP aus. Deaktiviert ein Administrator beispielsweise **create_comment**, können Clients keine Kommentare mehr in Ihrem Namen veröffentlichen. Direkt in Docmost können Sie weiterhin überall dort kommentieren, wo Sie dazu berechtigt sind.

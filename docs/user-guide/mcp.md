@@ -26,6 +26,16 @@ MCP must be enabled by a workspace admin before it can be used.
 
 Once enabled, any workspace member can connect their AI tools to the MCP server.
 
+## Choosing MCP tools (Admin)
+
+Workspace admins can enable or disable tools for the entire workspace. Changes apply to all new and existing MCP connections. On self-hosted instances, changing this selection requires the Enterprise edition.
+
+1. Go to **Settings** > **AI settings** > **MCP** and make sure MCP is on.
+2. Under **Tools**, expand a group to check or uncheck individual tools. You can also select or clear a whole group using its checkbox, or use **All tools** for the entire list.
+3. Click **Save**, then **Confirm**.
+
+Once you save a custom selection, tools added in future releases stay disabled until a workspace admin enables them.
+
 ## Connecting with OAuth
 
 Give your client the MCP server URL and it will handle the rest: it registers itself, sends you to Docmost to sign in, and asks you to authorize it.
@@ -37,7 +47,7 @@ On the authorization screen you choose what the application may do:
 | **Read** | View content without making changes |
 | **Write** | Create and modify content |
 
-Both are selected by default. Clearing **Write** connects the app in read-only mode, and it will only see the read tools.
+The permissions the app requests are selected by default. Clear **Write** to limit the app to the read tools enabled in your workspace.
 
 An application can never do more than your own account can. It acts as you, so space and page permissions still apply.
 
@@ -100,10 +110,12 @@ With this on, API keys are rejected by the MCP server. Clients that support OAut
 For clients that do not support OAuth, you can authenticate with a personal API key. This option is unavailable when **Enforce OAuth** is on.
 
 1. Go to **Settings** > **API keys**.
-2. Click **Create API Key**.
-3. Copy the key and store it securely. It cannot be viewed again.
+2. Click **Create API Key** and enter a name.
+3. Under **Permissions**, choose **Read-only** to limit the client to read tools or **Read and write** to also allow changes.
+4. Choose when the key expires and click **Create**.
+5. Copy the key and store it securely. It cannot be viewed again.
 
-The key is sent as a Bearer token in the Authorization header. Unlike OAuth, an API key is not limited to read or write permissions; it can do anything your account can do through the API.
+The client sends the key as a Bearer token in the Authorization header.
 
 ### Claude Desktop
 
@@ -163,7 +175,7 @@ Add the following to your Cursor MCP configuration (`.cursor/mcp.json`):
 
 ## Supported Tools
 
-The MCP server exposes the following tools:
+Your client can see and use a tool only if it is [enabled for your workspace](#choosing-mcp-tools-admin) and your OAuth app or API key has the required permission.
 
 ### Pages
 
@@ -212,8 +224,8 @@ The MCP server exposes the following tools:
 | **list_workspace_members** | List members of the workspace |
 | **get_current_user** | Get details of the authenticated user |
 
-Applications authorized with read-only permission see only the tools that read content. API keys have access to all tools.
-
 ## Permissions
 
-MCP respects the same permissions as the Docmost web application. The connected user can only access spaces and pages they have permission to view or edit. Actions like creating or updating pages require the appropriate write permissions.
+Your space and page permissions still apply. A client with write access cannot edit a page you can only view.
+
+Disabling a tool affects only MCP. For example, if an admin disables **create_comment**, clients can no longer post comments on your behalf. You can still comment directly in Docmost wherever you have permission.
