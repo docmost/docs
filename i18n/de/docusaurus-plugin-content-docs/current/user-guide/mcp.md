@@ -28,7 +28,7 @@ Nach der Aktivierung kann jedes Arbeitsbereich-Mitglied seine AI-Tools mit dem M
 
 ## MCP-Tools auswählen (Admin)
 
-Als Administrator können Sie Tools für den gesamten Arbeitsbereich aktivieren oder deaktivieren. Änderungen gelten für alle neuen und bestehenden MCP-Verbindungen. Bei selbst gehosteten Instanzen benötigen Sie die Enterprise-Edition, um die Auswahl zu ändern.
+Als Administrator können Sie Tools für den gesamten Arbeitsbereich aktivieren oder deaktivieren. Änderungen gelten für alle neuen und bestehenden MCP-Verbindungen.
 
 1. Gehen Sie zu **Einstellungen** > **KI-Einstellungen** > **MCP** und stellen Sie sicher, dass MCP aktiviert ist.
 2. Klappen Sie unter **Tools** eine Gruppe auf, um einzelne Tools zu aktivieren oder zu deaktivieren. Das Kontrollkästchen neben dem Gruppennamen gilt für die ganze Gruppe, das oberste Kontrollkästchen für alle Tools.
@@ -98,7 +98,7 @@ Die Verbindung bleibt bestehen, solange die Anwendung ihren Zugriff weiter nutzt
 
 ## OAuth erzwingen (Admin)
 
-Administratoren können festlegen, dass sich jeder MCP-Client über OAuth verbinden muss.
+Administratoren können festlegen, dass sich jeder MCP-Client über OAuth verbinden muss. Bei selbst gehosteten Instanzen benötigen Sie dafür die Enterprise-Edition.
 
 1. Gehen Sie zu **Einstellungen** > **KI-Einstellungen** > **MCP**.
 2. Aktivieren Sie **OAuth erzwingen**.

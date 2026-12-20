@@ -28,7 +28,7 @@ Once enabled, any workspace member can connect their AI tools to the MCP server.
 
 ## Choosing MCP tools (Admin)
 
-Workspace admins can enable or disable tools for the entire workspace. Changes apply to all new and existing MCP connections. On self-hosted instances, changing this selection requires the Enterprise edition.
+Workspace admins can enable or disable tools for the entire workspace. Changes apply to all new and existing MCP connections.
 
 1. Go to **Settings** > **AI settings** > **MCP** and make sure MCP is on.
 2. Under **Tools**, expand a group to check or uncheck individual tools. You can also select or clear a whole group using its checkbox, or use **All tools** for the entire list.
@@ -98,7 +98,7 @@ You stay connected as long as the application keeps using its access. Access tok
 
 ## Requiring OAuth (Admin)
 
-Admins can require every MCP client to connect through OAuth.
+Admins can require every MCP client to connect through OAuth. On self-hosted instances, enforcing OAuth requires the Enterprise edition.
 
 1. Go to **Settings** > **AI settings** > **MCP**.
 2. Turn on **Enforce OAuth**.
