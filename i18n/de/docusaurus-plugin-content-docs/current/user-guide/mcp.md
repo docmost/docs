@@ -217,7 +217,7 @@ Der MCP-Server stellt die folgenden Tools bereit:
 | **update_base_property** | Eine Eigenschaft umbenennen oder ihre Auswahlmöglichkeiten und Optionen ändern |
 | **create_base_rows** | Zeilen zu einer Base hinzufügen |
 | **update_base_rows** | Zellen in den Zeilen einer Base ändern |
-| **create_base_view** | Eine Tabellen-, Kanban- oder Kalenderansicht hinzufügen |
+| **create_base_view** | Eine Tabellen-, Kanban-, Kalender- oder Zeitleistenansicht hinzufügen |
 | **update_base_view** | Filter, Sortierung oder Layout einer Ansicht ändern |
 
 Die Base-Tools arbeiten mit [Bases](/user-guide/bases). Tools können keine Bases, Eigenschaften, Zeilen oder Ansichten löschen. Der Typ einer Eigenschaft lässt sich nur ändern, solange keine Zeile einen Wert darin hat. Seiten-Tools ändern keine Zeilen einer Base, und Bases lassen sich über MCP noch nicht duplizieren oder in einen anderen Bereich kopieren.

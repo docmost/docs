@@ -217,7 +217,7 @@ The MCP server exposes the following tools:
 | **update_base_property** | Rename a property or change its choices and options |
 | **create_base_rows** | Add rows to a base |
 | **update_base_rows** | Change cells in a base's rows |
-| **create_base_view** | Add a table, kanban or calendar view |
+| **create_base_view** | Add a table, kanban, calendar or timeline view |
 | **update_base_view** | Change a view's filter, sorting or layout |
 
 The base tools work with [Bases](/user-guide/bases). Tools can't delete bases, properties, rows or views. A property's type can only change while no row has a value in it. Page tools don't change a base's rows, and bases can't be duplicated or copied to another space through MCP yet.
