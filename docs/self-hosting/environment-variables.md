@@ -90,6 +90,12 @@ To configure your application, set the following environment variables. These va
 | `MAIL_FROM_ADDRESS` | `hello@example.com` | The email address that emails will be sent from.                |
 | `MAIL_FROM_NAME`    | `Docmost`           | The name that emails will be sent from.                         |
 
+## Invitations
+
+| Variable                      | Example | Description |
+|-------------------------------|---------|-------------|
+| `DISABLE_INVITATION_MESSAGES` | `true`  | Set to `true` to turn off custom messages on workspace invitations. **Add a custom message** no longer appears when inviting members, and invitation emails are sent without a message, including resent invitations that had one. A message sent through the API is ignored. Defaults to `false`. |
+
 ## Integrations
 
 Register a provider app and set its credentials before a workspace admin installs the integration. See the [integration setup guides](/self-hosting/integrations). Restart Docmost after changing these variables. Set `APP_URL` to the base address users open, such as `https://docmost.example.com`; each guide gives the callback URL to register.

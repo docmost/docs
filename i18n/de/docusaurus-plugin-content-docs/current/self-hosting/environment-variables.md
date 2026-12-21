@@ -90,6 +90,12 @@ Um Ihre Anwendung zu konfigurieren, setzen Sie die folgenden Umgebungsvariablen.
 | `MAIL_FROM_ADDRESS` | `hello@example.com` | Die E-Mail-Adresse, von der E-Mails gesendet werden.            |
 | `MAIL_FROM_NAME`    | `Docmost`           | Der Name, unter dem E-Mails gesendet werden.                    |
 
+## Einladungen
+
+| Variable                      | Beispiel | Beschreibung |
+|-------------------------------|----------|--------------|
+| `DISABLE_INVITATION_MESSAGES` | `true`   | Auf `true` setzen, um benutzerdefinierte Nachrichten in Einladungen zum Arbeitsbereich auszuschalten. **Benutzerdefinierte Nachricht hinzufügen** wird beim Einladen von Mitgliedern nicht mehr angezeigt, und Einladungs-E-Mails werden ohne Nachricht gesendet, auch bei erneut gesendeten Einladungen, die eine Nachricht enthielten. Eine über die API gesendete Nachricht wird ignoriert. Standardwert ist `false`. |
+
 ## Integrationen {#integrations}
 
 Registrieren Sie eine Anbieter-App und setzen Sie deren Zugangsdaten, bevor ein Arbeitsbereich-Administrator die Integration installiert. Siehe [Integrationsanleitungen](/self-hosting/integrations). Starten Sie Docmost nach Änderungen an diesen Variablen neu. Setzen Sie `APP_URL` auf die Basisadresse, die Benutzer öffnen, zum Beispiel `https://docmost.example.com`. Die jeweilige Anleitung nennt die Callback-URL, die Sie registrieren müssen.
