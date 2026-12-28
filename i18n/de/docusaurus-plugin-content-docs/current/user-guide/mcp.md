@@ -201,7 +201,7 @@ Der MCP-Server stellt die folgenden Tools bereit:
 
 | Tool | Beschreibung |
 |------|-------------|
-| **list_labels** | Beschriftungen der Seiten auflisten, auf die Sie Zugriff haben |
+| **list_labels** | Die in Ihren Bereichen verwendeten Beschriftungen auflisten |
 | **add_page_labels** | Beschriftungen zu einer Seite hinzufügen |
 | **remove_page_labels** | Beschriftungen von einer Seite entfernen |
 

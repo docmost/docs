@@ -201,7 +201,7 @@ The MCP server exposes the following tools:
 
 | Tool | Description |
 |------|-------------|
-| **list_labels** | List the labels on pages you have access to |
+| **list_labels** | List the labels used in your spaces |
 | **add_page_labels** | Add labels to a page |
 | **remove_page_labels** | Remove labels from a page |
 
