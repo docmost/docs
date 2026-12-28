@@ -40,6 +40,24 @@ Docmost unterstützt die Authentifizierung über OpenID Connect (OIDC) und ermö
 
 Nach erfolgreicher Konfiguration erscheint Ihr OIDC-Anbieter als verfügbare Anmeldemethode auf der Anmeldeseite von Docmost. Benutzer können sich nun über Ihre konfigurierte OIDC-Integration authentifizieren.
 
+## Verifizierte E-Mail-Adressen
+
+Wenn sich jemand zum ersten Mal über Ihren OIDC-Anbieter anmeldet, sucht Docmost anhand der E-Mail-Adresse nach dem Konto oder der Einladung dieser Person. Sendet der Anbieter für diese Adresse `email_verified: false`, hängt das Ergebnis davon ab, wozu die Adresse in Docmost gehört:
+
+- **Zu einem bestehenden Konto:** Docmost lehnt die Anmeldung mit dem Fehlercode `email_not_verified` ab. Bei Konten, die über SCIM erstellt wurden, funktioniert die Anmeldung trotzdem, wenn Ihr Anbieter für SCIM und OIDC dieselbe ID verwendet. Bei Authentik ist das standardmäßig der Fall.
+- **Zu einer Einladung:** Die Person muss sich über den Link in ihrer Einladungs-E-Mail anmelden. Über die Anmeldeseite lehnt Docmost die Anmeldung mit demselben Fehlercode ab.
+- **Zu keinem von beiden:** Die Person kann wie gewohnt beitreten, wenn **Registrierung erlauben** aktiviert ist.
+
+Wer sich bereits über den Anbieter angemeldet hat, kann sich weiterhin anmelden. Docmost behält die bisherige E-Mail-Adresse bei, bis der Anbieter die neue als verifiziert kennzeichnet.
+
+Sendet Ihr Anbieter kein `email_verified`, akzeptiert Docmost die Adresse. Die Ausnahme ist Microsoft Entra ID mit einer gemeinsamen Issuer-URL (siehe unten).
+
+### Fehler `email_not_verified` beheben
+
+- **Keycloak:** Aktivieren Sie **Email verified** für den Benutzer. Wenn Ihre Benutzer aus LDAP oder von einem anderen Identitätsanbieter stammen, aktivieren Sie stattdessen dort **Trust Email**. Bei einem anderen Identitätsanbieter werden Personen, die bereits ein Keycloak-Konto haben, nur aktualisiert, wenn **Sync mode** auf **Force** steht. Adressen, die der Anbieter selbst als nicht verifiziert kennzeichnet, bleiben nicht verifiziert.
+- **Authentik:** Seit Version 2025.10 sendet Authentik standardmäßig für jeden Benutzer `email_verified: false`. Wenn Benutzer ihre E-Mail-Adresse in Authentik nicht selbst wählen oder ändern können, [fügen Sie ein eigenes E-Mail-Scope-Mapping hinzu](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/), das `True` zurückgibt.
+- **Microsoft Entra ID:** Verwenden Sie die Issuer-URL Ihres eigenen Mandanten, `https://login.microsoftonline.com/<tenant-id>/v2.0`. Über die gemeinsamen URLs `/common` und `/organizations` können sich Benutzer beliebiger Microsoft-Mandanten anmelden. Docmost behandelt ihre Adressen deshalb als nicht verifiziert. Wenn sich Gäste bereits über eine gemeinsame URL anmelden, fügen Sie einen neuen Anbieter mit der URL Ihres Mandanten hinzu und löschen Sie den alten, statt ihn zu bearbeiten. Gäste haben in Ihrem Mandanten eine andere ID, deshalb würde Docmost sie nach einer Bearbeitung mit `identity_mismatch` ablehnen.
+
 ## Gruppensynchronisierung
 
 ### Wie die Gruppensynchronisierung funktioniert

@@ -39,6 +39,24 @@ Docmost supports authentication through OpenID Connect (OIDC), allowing integrat
 
 After successful configuration, your OIDC provider will appear as an available login method on the Docmost login page. Users can now authenticate through your configured OIDC integration.
 
+## Verified Email Addresses
+
+The first time someone signs in through your OIDC provider, Docmost uses their email address to find their account or invitation. If the provider sends `email_verified: false` for that address, the result depends on what the address belongs to in Docmost:
+
+- **An existing account:** Docmost refuses the sign-in with the error code `email_not_verified`. Accounts created through SCIM can still sign in if your provider uses the same ID for SCIM and OIDC, as Authentik does by default.
+- **An invitation:** The person has to sign in from the link in their invitation email. From the login page, Docmost refuses the sign-in with the same error code.
+- **Neither:** The person can join as usual if **Allow signup** is on.
+
+Anyone who has already signed in through the provider can still sign in. Docmost keeps their current email address until the provider marks the new one as verified.
+
+If your provider doesn't send `email_verified`, Docmost accepts the address. The exception is Microsoft Entra ID with a shared issuer URL, described below.
+
+### Fixing `email_not_verified` Errors
+
+- **Keycloak:** Turn on **Email verified** for the user. If your users come from LDAP or another identity provider, turn on **Trust Email** there instead. With another identity provider, people who already have a Keycloak account are only updated if **Sync mode** is **Force**, and addresses the provider itself marks as unverified stay unverified.
+- **Authentik:** Since version 2025.10, Authentik sends `email_verified: false` for every user by default. If users can't choose or change their own email address in Authentik, [add a custom email scope mapping](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) that returns `True`.
+- **Microsoft Entra ID:** Use your own tenant's issuer URL, `https://login.microsoftonline.com/<tenant-id>/v2.0`. With the shared `/common` and `/organizations` URLs, users of any Microsoft tenant can sign in. Docmost therefore treats their addresses as unverified. If guests already sign in through a shared URL, add a new provider with your tenant's URL and delete the old one instead of editing it. Guests have a different ID in your tenant, so after an edit Docmost would refuse them with `identity_mismatch`.
+
 ## Group Synchronization
 
 ### How Group Sync Works
