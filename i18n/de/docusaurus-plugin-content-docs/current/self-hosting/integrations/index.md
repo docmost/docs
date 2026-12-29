@@ -27,7 +27,7 @@ Fügen Sie eine unterstützte URL in einen Absatz ein. Wählen Sie unter **Einf�
 | Konto nicht verbunden | Eine Beschriftung aus der URL und eine Schaltfläche zum Verbinden; öffentliche GitHub-Repositorys zeigen eine vollständige Vorschau |
 | Konto verbunden, ohne Zugriff, oder anonymer Besucher | Eine Beschriftung aus der URL |
 
-Vorschauen werden bis zu fünf Minuten zwischengespeichert, auch nach einer Berechtigungsänderung. Warten Sie fünf Minuten und laden Sie die Seite dann neu, um aktualisierte Informationen zu sehen.
+Die meisten Vorschauen bleiben bis zu fünf Minuten zwischengespeichert, auch nach einer Berechtigungsänderung. Bei [Slack-Links](/self-hosting/integrations/slack#link-previews) prüft Docmost Ihren Zugriff erneut, wenn Sie die Seite wieder öffnen.
 
 ## Verbindung trennen oder Integration deinstallieren {#disconnect-or-uninstall}
 

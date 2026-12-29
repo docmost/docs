@@ -146,6 +146,16 @@ Beide Integrationen verwenden diese Variablen, daher kann eine Entra-App beide b
 | `INTEGRATION_MICROSOFT_CLIENT_SECRET` | `<client-secret-value>` | Wert des geheimen Clientschlüssels der Microsoft-Entra-Anwendung. |
 | `INTEGRATION_MICROSOFT_TENANT_ID` | `<tenant-id>` | ID des Verzeichnisses für die Anmeldung. Für Azure DevOps das mit der Organisation verbundene Verzeichnis. Für eine Single-Tenant-App erforderlich. Ohne Angabe wird `organizations` verwendet. Eine Mandantendomäne ist ebenfalls zulässig. Microsoft 365 behält das bei der Installation gespeicherte Verzeichnis. |
 
+### Slack
+
+Die [Einrichtung von Slack](/self-hosting/integrations/slack) erfordert eine Docmost-Version mit aktivierter Slack-Integration. Diese Variablen allein aktivieren die Integration nicht.
+
+| Variable | Beispiel | Beschreibung |
+|----------|----------|--------------|
+| `INTEGRATION_SLACK_CLIENT_ID` | `<client-id>` | Client-ID der Slack-App. |
+| `INTEGRATION_SLACK_CLIENT_SECRET` | `<client-secret>` | Client-Secret für die Installation der App und die Verbindung von Konten. |
+| `INTEGRATION_SLACK_SIGNING_SECRET` | `<signing-secret>` | Signing Secret, mit dem Docmost eingehende Anfragen von Slack prüft. |
+
 ## AI-Konfiguration
 
 | Variable                      | Beispiel                       | Beschreibung                                                                                                                                                            |

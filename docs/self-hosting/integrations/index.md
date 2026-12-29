@@ -27,7 +27,7 @@ Paste a supported URL into a paragraph. In **Paste as**, choose **Card**, **Ment
 | Not connected | A label based on the URL and a connect button; public GitHub repositories show a full preview |
 | Connected without access, or anonymous | A label based on the URL |
 
-Previews are cached for up to five minutes, including after a permission change. Wait five minutes before reloading to see updated information.
+Most previews stay cached for up to five minutes, even after permissions change. For [Slack links](/self-hosting/integrations/slack#link-previews), Docmost checks your access again when you reopen the page.
 
 ## Disconnect or uninstall
 

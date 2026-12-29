@@ -146,6 +146,16 @@ Both integrations use these variables, so one Entra app can serve both.
 | `INTEGRATION_MICROSOFT_CLIENT_SECRET` | `<client-secret-value>` | Microsoft Entra client secret value. |
 | `INTEGRATION_MICROSOFT_TENANT_ID` | `<tenant-id>` | Directory ID used for sign-in. For Azure DevOps, the directory connected to the organization. Required for a single-tenant app. If unset, uses `organizations`. A tenant domain is also accepted. Microsoft 365 keeps the directory saved when it was installed. |
 
+### Slack
+
+[Slack setup](/self-hosting/integrations/slack) requires a build with Slack enabled. These variables alone do not enable it.
+
+| Variable | Example | Description |
+|----------|---------|-------------|
+| `INTEGRATION_SLACK_CLIENT_ID` | `<client-id>` | Client ID of the Slack app. |
+| `INTEGRATION_SLACK_CLIENT_SECRET` | `<client-secret>` | Client secret for installing the app and connecting accounts. |
+| `INTEGRATION_SLACK_SIGNING_SECRET` | `<signing-secret>` | Signing secret Docmost uses to verify incoming Slack requests. |
+
 ## AI Configuration
 
 | Variable                      | Example                        | Description                                                                                                                                                              |
