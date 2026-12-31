@@ -3,7 +3,7 @@ sidebar_position: 15
 ---
 # Translations
 
-Docmost is built for global teams and communities. The platform is available in over 12 languages, making it accessible to users across regions and industries.
+Docmost is built for global teams and communities. The platform is available in 15 languages, making it accessible to users across regions and industries.
 
 Supported languages include:
 
@@ -18,7 +18,10 @@ Supported languages include:
 🇷🇺 Russian  
 🇪🇸 Spanish  
 🇳🇱 Dutch  
-🇺🇦 Ukrainian
+🇺🇦 Ukrainian  
+🇩🇰 Danish  
+🇫🇮 Finnish  
+🇸🇪 Swedish
 
 Language settings can be managed by each user from the "Settings > Preferences" page, ensuring each person sees the UI in their preferred language.
 
