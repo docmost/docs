@@ -169,11 +169,11 @@ The MCP server exposes the following tools:
 
 | Tool | Description |
 |------|-------------|
-| **search_pages** | Search for pages by keyword |
-| **get_page** | Get the content of a specific page |
+| **search_pages** | Search for pages by keyword, optionally only those with certain labels |
+| **get_page** | Get the content and labels of a specific page |
 | **create_page** | Create a new page in a space, optionally from a template |
 | **update_page** | Update an existing page's title or content |
-| **list_pages** | List recent pages in a space |
+| **list_pages** | List recent pages in a space or with a specific label |
 | **list_child_pages** | List child pages of a specific page |
 | **duplicate_page** | Duplicate a page within its space |
 | **copy_page_to_space** | Copy a page to a different space |
@@ -196,6 +196,16 @@ The MCP server exposes the following tools:
 | **get_comments** | Get comments on a page |
 | **create_comment** | Add a comment to a page |
 | **update_comment** | Update an existing comment |
+
+### Labels
+
+| Tool | Description |
+|------|-------------|
+| **list_labels** | List the labels used in your spaces |
+| **add_page_labels** | Add labels to a page |
+| **remove_page_labels** | Remove labels from a page |
+
+Adding and removing [labels](/user-guide/pages/labels) needs edit access to the page. A label that doesn't exist yet is created when it is added.
 
 ### Templates
 

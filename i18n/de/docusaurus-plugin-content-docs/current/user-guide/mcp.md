@@ -169,11 +169,11 @@ Der MCP-Server stellt die folgenden Tools bereit:
 
 | Tool | Beschreibung |
 |------|-------------|
-| **search_pages** | Seiten nach Stichwort durchsuchen |
-| **get_page** | Den Inhalt einer bestimmten Seite abrufen |
+| **search_pages** | Seiten nach Stichwort durchsuchen, optional nur solche mit bestimmten Beschriftungen |
+| **get_page** | Den Inhalt und die Beschriftungen einer bestimmten Seite abrufen |
 | **create_page** | Eine neue Seite in einem Bereich erstellen, optional aus einer Vorlage |
 | **update_page** | Titel oder Inhalt einer vorhandenen Seite aktualisieren |
-| **list_pages** | Zuletzt verwendete Seiten in einem Bereich auflisten |
+| **list_pages** | Zuletzt verwendete Seiten in einem Bereich oder mit einer bestimmten Beschriftung auflisten |
 | **list_child_pages** | Untergeordnete Seiten einer bestimmten Seite auflisten |
 | **duplicate_page** | Eine Seite innerhalb ihres Bereichs duplizieren |
 | **copy_page_to_space** | Eine Seite in einen anderen Bereich kopieren |
@@ -196,6 +196,16 @@ Der MCP-Server stellt die folgenden Tools bereit:
 | **get_comments** | Kommentare auf einer Seite abrufen |
 | **create_comment** | Einen Kommentar zu einer Seite hinzufügen |
 | **update_comment** | Einen vorhandenen Kommentar aktualisieren |
+
+### Beschriftungen
+
+| Tool | Beschreibung |
+|------|-------------|
+| **list_labels** | Die in Ihren Bereichen verwendeten Beschriftungen auflisten |
+| **add_page_labels** | Beschriftungen zu einer Seite hinzufügen |
+| **remove_page_labels** | Beschriftungen von einer Seite entfernen |
+
+Zum Hinzufügen und Entfernen von [Beschriftungen](/user-guide/pages/labels) benötigen Sie Bearbeitungsrechte für die Seite. Eine Beschriftung, die es noch nicht gibt, wird beim Hinzufügen erstellt.
 
 ### Vorlagen
 
