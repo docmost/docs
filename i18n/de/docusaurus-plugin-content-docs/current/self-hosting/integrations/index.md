@@ -8,6 +8,8 @@ Das Teilen einer Docmost-Seite gewährt anderen keinen Zugriff auf die verlinkte
 
 <DocCardList />
 
+Mit Docmost Enterprise können Sie außerdem Dateien aus [Microsoft 365](/self-hosting/integrations/microsoft-365#add-files-to-a-page), [Box](/self-hosting/integrations/box#add-files-and-folders-to-a-page) und [Dropbox](/self-hosting/integrations/dropbox#add-files-and-folders-to-a-page) einbetten. Box und Dropbox unterstützen Ordnerlisten, Galerien und die Suche über das eigene Konto des jeweiligen Lesers.
+
 ## Installieren und verbinden {#install-and-connect}
 
 Registrieren Sie zunächst die OAuth-App und konfigurieren Sie den Docmost-Server anhand der jeweiligen Anleitung oben. Starten Sie Docmost nach Konfigurationsänderungen neu. Alle Integrationseinstellungen finden Sie in der [Referenz der Umgebungsvariablen](/self-hosting/environment-variables#integrations).
